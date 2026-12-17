@@ -7,10 +7,10 @@
 "marketCap": 4745774759936,
 "sharesOutstanding": 14532182000,
 "impliedSharesOutstanding": 14532182000,
-"trailingPE": 36.900566,
+"trailingPE": 36.36637,
 "forwardPE": 30.887342,
 "priceToBook": 42.340206,
-"dividendYield": 0.32,
+"dividendYield": 0.33,
 "px": 326.57
 },
 "ABBN.SW": {
@@ -24,7 +24,7 @@
 "trailingPE": 30.254543,
 "forwardPE": 21.948753,
 "priceToBook": 8.800864,
-"dividendYield": 1.39,
+"dividendYield": 1.41,
 "px": 66.56
 },
 "ABBV": {
@@ -38,7 +38,7 @@
 "trailingPE": 48.88316,
 "forwardPE": 17.542507,
 "priceToBook": -109.718475,
-"dividendYield": 2.41,
+"dividendYield": 2.43,
 "px": 284.5
 },
 "ABI.BR": {
@@ -52,7 +52,7 @@
 "trailingPE": 16.695036,
 "forwardPE": 16.464825,
 "priceToBook": 1.6729065,
-"dividendYield": 1.96,
+"dividendYield": 1.98,
 "px": 70.62
 },
 "ABT": {
@@ -63,10 +63,10 @@
 "marketCap": 181490171904,
 "sharesOutstanding": 1731941601,
 "impliedSharesOutstanding": 1731941601,
-"trailingPE": 39.24719,
+"trailingPE": 39.100746,
 "forwardPE": 17.668125,
 "priceToBook": 3.556785,
-"dividendYield": 2.59,
+"dividendYield": 2.56,
 "px": 104.79
 },
 "ACN": {
@@ -77,10 +77,10 @@
 "marketCap": 130493906944,
 "sharesOutstanding": 590737475,
 "impliedSharesOutstanding": 590737475,
-"trailingPE": 16.29056,
-"forwardPE": 13.923942,
+"trailingPE": 16.734848,
+"forwardPE": 13.9571705,
 "priceToBook": 4.167374,
-"dividendYield": 2.92,
+"dividendYield": 3.1,
 "px": 220.9
 },
 "AD.AS": {
@@ -94,7 +94,7 @@
 "trailingPE": 13.75969,
 "forwardPE": 12.232605,
 "priceToBook": 2.1366236,
-"dividendYield": 3.46,
+"dividendYield": 3.49,
 "px": 35.5
 },
 "ADBE": {
@@ -105,7 +105,7 @@
 "marketCap": 78338179072,
 "sharesOutstanding": 389200000,
 "impliedSharesOutstanding": 389200000,
-"trailingPE": 11.397509,
+"trailingPE": 11.016968,
 "forwardPE": 6.533845,
 "priceToBook": 6.4052954,
 "dividendYield": 0.0,
@@ -119,10 +119,10 @@
 "marketCap": 163743137792,
 "sharesOutstanding": 482676413,
 "impliedSharesOutstanding": 482676413,
-"trailingPE": 33.588116,
+"trailingPE": 33.226246,
 "forwardPE": 17.137808,
 "priceToBook": 4.8289704,
-"dividendYield": 1.35,
+"dividendYield": 1.3,
 "px": 339.24
 },
 "ADP": {
@@ -133,10 +133,10 @@
 "marketCap": 120358207488,
 "sharesOutstanding": 394759432,
 "impliedSharesOutstanding": 394759432,
-"trailingPE": 27.717274,
+"trailingPE": 27.029257,
 "forwardPE": 22.546818,
 "priceToBook": 23.686298,
-"dividendYield": 2.46,
+"dividendYield": 2.49,
 "px": 304.89
 },
 "ADS.DE": {
@@ -150,7 +150,7 @@
 "trailingPE": 17.200645,
 "forwardPE": 13.595217,
 "priceToBook": 4.3949833,
-"dividendYield": 1.71,
+"dividendYield": 1.77,
 "px": 159.45
 },
 "ADYEN.AS": {
@@ -189,7 +189,7 @@
 "marketCap": 154261307392,
 "sharesOutstanding": 789141199,
 "impliedSharesOutstanding": 789141199,
-"trailingPE": 25.061537,
+"trailingPE": 24.49624,
 "forwardPE": 40.81002,
 "priceToBook": 5.7685833,
 "dividendYield": 1.6,
@@ -231,10 +231,10 @@
 "marketCap": 168334802944,
 "sharesOutstanding": 373994237,
 "impliedSharesOutstanding": 373994237,
-"trailingPE": 14.747706,
+"trailingPE": 14.742876,
 "forwardPE": 13.533725,
 "priceToBook": 2.7781205,
-"dividendYield": 3.77,
+"dividendYield": 3.8,
 "px": 450.1
 },
 "AMAT": {
@@ -245,10 +245,10 @@
 "marketCap": 239995191296,
 "sharesOutstanding": 787127571,
 "impliedSharesOutstanding": 787127571,
-"trailingPE": 24.748377,
+"trailingPE": 24.160063,
 "forwardPE": 12.247267,
 "priceToBook": 9.226532,
-"dividendYield": 0.71,
+"dividendYield": 0.7,
 "px": 304.9
 },
 "AMD": {
@@ -273,10 +273,10 @@
 "marketCap": 252556984320,
 "sharesOutstanding": 540911490,
 "impliedSharesOutstanding": 540911490,
-"trailingPE": 27.693356,
+"trailingPE": 27.225073,
 "forwardPE": 18.54251,
 "priceToBook": 17.596668,
-"dividendYield": 2.22,
+"dividendYield": 2.26,
 "px": 466.91
 },
 "AMZN": {
@@ -332,7 +332,7 @@
 "trailingPE": 35.0486,
 "forwardPE": 21.515717,
 "priceToBook": 21.28731,
-"dividendYield": 0.63,
+"dividendYield": 0.61,
 "px": 1226.0
 },
 "ATS.VI": {
@@ -360,7 +360,7 @@
 "trailingPE": 38.534187,
 "forwardPE": 11.753489,
 "priceToBook": 15.323307,
-"dividendYield": 0.83,
+"dividendYield": 0.8,
 "px": 360.68
 },
 "AXP": {
@@ -374,7 +374,7 @@
 "trailingPE": 16.285635,
 "forwardPE": 14.306849,
 "priceToBook": 5.418471,
-"dividendYield": 1.27,
+"dividendYield": 1.31,
 "px": 289.07
 },
 "BA": {
@@ -385,7 +385,7 @@
 "marketCap": 119279566848,
 "sharesOutstanding": 792449940,
 "impliedSharesOutstanding": 792449940,
-"trailingPE": 15.630322,
+"trailingPE": 15.533541,
 "forwardPE": 72.72833,
 "priceToBook": 18.222761,
 "dividendYield": 0.0,
@@ -402,7 +402,7 @@
 "trailingPE": 10.68735,
 "forwardPE": 8.658142,
 "priceToBook": 1.1407464,
-"dividendYield": 2.89,
+"dividendYield": 2.86,
 "px": 44.78
 },
 "BAS.DE": {
@@ -413,10 +413,10 @@
 "marketCap": 42120605696,
 "sharesOutstanding": 860921903,
 "impliedSharesOutstanding": 860921903,
-"trailingPE": 21.744444,
+"trailingPE": 21.458334,
 "forwardPE": 15.379513,
 "priceToBook": 1.1470202,
-"dividendYield": 4.55,
+"dividendYield": 4.53,
 "px": 48.925
 },
 "BAYN.DE": {
@@ -430,7 +430,7 @@
 "trailingPE": null,
 "forwardPE": 11.302218,
 "priceToBook": 1.8540593,
-"dividendYield": 0.2,
+"dividendYield": 0.19,
 "px": 55.06
 },
 "BBVA.MC": {
@@ -444,7 +444,7 @@
 "trailingPE": 10.377551,
 "forwardPE": 8.636723,
 "priceToBook": 1.9303408,
-"dividendYield": 4.69,
+"dividendYield": 4.77,
 "px": 20.34
 },
 "BEI.DE": {
@@ -458,7 +458,7 @@
 "trailingPE": 18.292343,
 "forwardPE": 19.896479,
 "priceToBook": 1.9103001,
-"dividendYield": 1.23,
+"dividendYield": 1.24,
 "px": 78.84
 },
 "BG.VI": {
@@ -472,7 +472,7 @@
 "trailingPE": 12.580927,
 "forwardPE": 8.858869,
 "priceToBook": 2.4820492,
-"dividendYield": 4.26,
+"dividendYield": 4.35,
 "px": 143.8
 },
 "BKNG": {
@@ -483,10 +483,10 @@
 "marketCap": 108647309312,
 "sharesOutstanding": 743701257,
 "impliedSharesOutstanding": 743701257,
-"trailingPE": 16.377802,
+"trailingPE": 15.844901,
 "forwardPE": 11.924059,
 "priceToBook": -10.472402,
-"dividendYield": 1.11,
+"dividendYield": 1.15,
 "px": 146.09
 },
 "BMW.DE": {
@@ -497,10 +497,10 @@
 "marketCap": 34664079360,
 "sharesOutstanding": 591133711,
 "impliedSharesOutstanding": 591133711,
-"trailingPE": 5.800198,
+"trailingPE": 5.6602316,
 "forwardPE": 7.6410875,
 "priceToBook": 0.36043566,
-"dividendYield": 7.47,
+"dividendYield": 7.32,
 "px": 58.64
 },
 "BN.PA": {
@@ -539,7 +539,7 @@
 "marketCap": 7646649344,
 "sharesOutstanding": 144385372,
 "impliedSharesOutstanding": 144385372,
-"trailingPE": 20.13688,
+"trailingPE": 19.835205,
 "forwardPE": 13.103592,
 "priceToBook": 1.6637869,
 "dividendYield": 3.54,
@@ -553,7 +553,7 @@
 "marketCap": 1185842855936,
 "sharesOutstanding": 1403805594,
 "impliedSharesOutstanding": 2124519233,
-"trailingPE": 15.821145,
+"trailingPE": 15.621886,
 "forwardPE": 24.463306,
 "priceToBook": 0.0010405601,
 "dividendYield": 0.0,
@@ -570,7 +570,7 @@
 "trailingPE": 31.363636,
 "forwardPE": 17.92208,
 "priceToBook": 0.76604253,
-"dividendYield": 4.34,
+"dividendYield": 4.35,
 "px": 20.7
 },
 "CAT": {
@@ -581,10 +581,10 @@
 "marketCap": 249219514368,
 "sharesOutstanding": 457594174,
 "impliedSharesOutstanding": 457594174,
-"trailingPE": 21.526878,
+"trailingPE": 21.374804,
 "forwardPE": 16.94543,
 "priceToBook": 11.600707,
-"dividendYield": 1.23,
+"dividendYield": 1.2,
 "px": 544.63
 },
 "CBK.DE": {
@@ -598,7 +598,7 @@
 "trailingPE": 11.088339,
 "forwardPE": 8.108883,
 "priceToBook": 1.2741077,
-"dividendYield": 3.43,
+"dividendYield": 3.46,
 "px": 31.38
 },
 "CEG": {
@@ -612,7 +612,7 @@
 "trailingPE": 20.257235,
 "forwardPE": 18.833532,
 "priceToBook": 2.708629,
-"dividendYield": 0.72,
+"dividendYield": 0.68,
 "px": 252.0
 },
 "CFR.SW": {
@@ -626,7 +626,7 @@
 "trailingPE": 24.696508,
 "forwardPE": 20.056175,
 "priceToBook": 4.417621,
-"dividendYield": 1.97,
+"dividendYield": 2.03,
 "px": 162.75
 },
 "CMCSA": {
@@ -637,10 +637,10 @@
 "marketCap": 90870251520,
 "sharesOutstanding": 3541561960,
 "impliedSharesOutstanding": 3551006335,
-"trailingPE": 8.201923,
+"trailingPE": 8.098101,
 "forwardPE": 7.243464,
 "priceToBook": 0.9815504,
-"dividendYield": 5.06,
+"dividendYield": 5.16,
 "px": 25.59
 },
 "CON.DE": {
@@ -654,7 +654,7 @@
 "trailingPE": 19.118986,
 "forwardPE": 11.265336,
 "priceToBook": 3.2508283,
-"dividendYield": 3.55,
+"dividendYield": 3.54,
 "px": 75.52
 },
 "COST": {
@@ -665,10 +665,10 @@
 "marketCap": 449796734976,
 "sharesOutstanding": 443801000,
 "impliedSharesOutstanding": 443801000,
-"trailingPE": 48.820328,
-"forwardPE": 40.44721,
-"priceToBook": 12.547944,
-"dividendYield": 0.57,
+"trailingPE": 46.23677,
+"forwardPE": 40.436417,
+"priceToBook": 18.846884,
+"dividendYield": 0.58,
 "px": 1013.51
 },
 "CPI.VI": {
@@ -696,7 +696,7 @@
 "trailingPE": 13.972371,
 "forwardPE": 9.737449,
 "priceToBook": 3.0463848,
-"dividendYield": 1.07,
+"dividendYield": 1.12,
 "px": 156.77
 },
 "CRWD": {
@@ -708,7 +708,7 @@
 "sharesOutstanding": 1030596521,
 "impliedSharesOutstanding": 1030596521,
 "trailingPE": 1959.4167,
-"forwardPE": 141.7385,
+"forwardPE": 141.70605,
 "priceToBook": 40.984837,
 "dividendYield": 0.0,
 "px": 235.13
@@ -738,7 +738,7 @@
 "trailingPE": 31.954788,
 "forwardPE": 19.861639,
 "priceToBook": 9.161266,
-"dividendYield": 1.41,
+"dividendYield": 1.4,
 "px": 120.15
 },
 "CVX": {
@@ -752,7 +752,7 @@
 "trailingPE": 14.156387,
 "forwardPE": 11.6875515,
 "priceToBook": 1.9360182,
-"dividendYield": 3.62,
+"dividendYield": 3.69,
 "px": 192.81
 },
 "DB1.DE": {
@@ -763,7 +763,7 @@
 "marketCap": 55594549248,
 "sharesOutstanding": 178187660,
 "impliedSharesOutstanding": 178187660,
-"trailingPE": 25.763832,
+"trailingPE": 25.742575,
 "forwardPE": 22.450678,
 "priceToBook": 5.1060486,
 "dividendYield": 1.35,
@@ -780,7 +780,7 @@
 "trailingPE": 8.266176,
 "forwardPE": 7.0882545,
 "priceToBook": 0.6562449,
-"dividendYield": 3.39,
+"dividendYield": 3.51,
 "px": 28.105
 },
 "DG.PA": {
@@ -805,10 +805,10 @@
 "marketCap": 61516197888,
 "sharesOutstanding": 1110000000,
 "impliedSharesOutstanding": 1110000000,
-"trailingPE": 16.69277,
-"forwardPE": 13.990922,
+"trailingPE": 16.494047,
+"forwardPE": 13.929312,
 "priceToBook": 2.6294065,
-"dividendYield": 3.33,
+"dividendYield": 3.39,
 "px": 55.42
 },
 "DIS": {
@@ -819,10 +819,10 @@
 "marketCap": 215621664768,
 "sharesOutstanding": 1708029668,
 "impliedSharesOutstanding": 1708029668,
-"trailingPE": 22.869564,
+"trailingPE": 22.422735,
 "forwardPE": 14.709515,
 "priceToBook": 1.9625951,
-"dividendYield": 1.51,
+"dividendYield": 1.58,
 "px": 126.24
 },
 "DOC.VI": {
@@ -847,7 +847,7 @@
 "marketCap": 128795697152,
 "sharesOutstanding": 4782610264,
 "impliedSharesOutstanding": 4782610264,
-"trailingPE": 14.478495,
+"trailingPE": 14.324469,
 "forwardPE": 10.554204,
 "priceToBook": 2.0662932,
 "dividendYield": 3.68,
@@ -864,7 +864,7 @@
 "trailingPE": 23.715847,
 "forwardPE": 9.278798,
 "priceToBook": 1.4046217,
-"dividendYield": 4.19,
+"dividendYield": 4.27,
 "px": 43.4
 },
 "EBS.VI": {
@@ -920,7 +920,7 @@
 "trailingPE": 15.376713,
 "forwardPE": 7.616495,
 "priceToBook": 1.188837,
-"dividendYield": 4.77,
+"dividendYield": 4.94,
 "px": 22.45
 },
 "ENR.DE": {
@@ -934,7 +934,7 @@
 "trailingPE": 28.329521,
 "forwardPE": 13.964292,
 "priceToBook": 9.300579,
-"dividendYield": 0.56,
+"dividendYield": 0.57,
 "px": 123.8
 },
 "EOAN.DE": {
@@ -948,7 +948,7 @@
 "trailingPE": 11.190476,
 "forwardPE": 15.0697775,
 "priceToBook": 2.1863008,
-"dividendYield": 3.02,
+"dividendYield": 3.03,
 "px": 18.8
 },
 "EVN.VI": {
@@ -962,7 +962,7 @@
 "trailingPE": 10.459364,
 "forwardPE": 11.773223,
 "priceToBook": 0.8146192,
-"dividendYield": 2.98,
+"dividendYield": 3.04,
 "px": 29.6
 },
 "FME.DE": {
@@ -976,7 +976,7 @@
 "trailingPE": 12.567568,
 "forwardPE": 9.8572035,
 "priceToBook": 0.75462514,
-"dividendYield": 3.97,
+"dividendYield": 3.98,
 "px": 37.2
 },
 "FRE.DE": {
@@ -990,7 +990,7 @@
 "trailingPE": 17.830389,
 "forwardPE": 13.112488,
 "priceToBook": 1.3857689,
-"dividendYield": 2.04,
+"dividendYield": 2.07,
 "px": 50.46
 },
 "G1A.DE": {
@@ -1004,7 +1004,7 @@
 "trailingPE": 25.272728,
 "forwardPE": 18.131632,
 "priceToBook": 4.3973427,
-"dividendYield": 1.83,
+"dividendYield": 1.85,
 "px": 69.5
 },
 "G24.DE": {
@@ -1015,10 +1015,10 @@
 "marketCap": 6107448320,
 "sharesOutstanding": 69640229,
 "impliedSharesOutstanding": 69640229,
-"trailingPE": 19.402655,
+"trailingPE": 19.232456,
 "forwardPE": 18.38139,
 "priceToBook": 4.956202,
-"dividendYield": 1.68,
+"dividendYield": 1.69,
 "px": 87.7
 },
 "GE": {
@@ -1029,10 +1029,10 @@
 "marketCap": 330879303680,
 "sharesOutstanding": 1033351921,
 "impliedSharesOutstanding": 1033351921,
-"trailingPE": 37.626324,
+"trailingPE": 36.594288,
 "forwardPE": 34.33357,
 "priceToBook": 18.884172,
-"dividendYield": 0.56,
+"dividendYield": 0.59,
 "px": 320.2
 },
 "GEBN.SW": {
@@ -1046,7 +1046,7 @@
 "trailingPE": 30.303675,
 "forwardPE": 27.146044,
 "priceToBook": 16.605358,
-"dividendYield": 2.22,
+"dividendYield": 2.27,
 "px": 568.8
 },
 "GILD": {
@@ -1060,7 +1060,7 @@
 "trailingPE": null,
 "forwardPE": 15.335149,
 "priceToBook": 14.773506,
-"dividendYield": 2.05,
+"dividendYield": 2.11,
 "px": 155.24
 },
 "GIVN.SW": {
@@ -1074,7 +1074,7 @@
 "trailingPE": 41.45083,
 "forwardPE": 31.43938,
 "priceToBook": 8.927242,
-"dividendYield": 1.68,
+"dividendYield": 1.69,
 "px": 4257.0
 },
 "GOOGL": {
@@ -1102,7 +1102,7 @@
 "trailingPE": 11.401006,
 "forwardPE": 10.664033,
 "priceToBook": 2.1610293,
-"dividendYield": 2.57,
+"dividendYield": 2.52,
 "px": 792.94
 },
 "HD": {
@@ -1116,7 +1116,7 @@
 "trailingPE": 23.055439,
 "forwardPE": 20.946941,
 "priceToBook": 18.081453,
-"dividendYield": 2.74,
+"dividendYield": 2.84,
 "px": 328.54
 },
 "HEI.DE": {
@@ -1127,10 +1127,10 @@
 "marketCap": 29183115264,
 "sharesOutstanding": 175801909,
 "impliedSharesOutstanding": 175801909,
-"trailingPE": 14.497817,
-"forwardPE": 11.417536,
+"trailingPE": 14.236707,
+"forwardPE": 11.423703,
 "priceToBook": 1.5661263,
-"dividendYield": 1.98,
+"dividendYield": 2.13,
 "px": 166.0
 },
 "HEN3.DE": {
@@ -1144,7 +1144,7 @@
 "trailingPE": 18.45629,
 "forwardPE": 14.550369,
 "priceToBook": 1.6730126,
-"dividendYield": 2.35,
+"dividendYield": 2.36,
 "px": 86.56
 },
 "HNR1.DE": {
@@ -1155,10 +1155,10 @@
 "marketCap": 34852573184,
 "sharesOutstanding": 120597134,
 "impliedSharesOutstanding": 120597134,
-"trailingPE": 12.548849,
+"trailingPE": 12.581629,
 "forwardPE": 11.858297,
 "priceToBook": 2.5501425,
-"dividendYield": 4.31,
+"dividendYield": 4.34,
 "px": 289.0
 },
 "HOLN.SW": {
@@ -1172,7 +1172,7 @@
 "trailingPE": 102.34286,
 "forwardPE": 16.463743,
 "priceToBook": 2.511041,
-"dividendYield": 2.36,
+"dividendYield": 2.37,
 "px": 71.64
 },
 "HON": {
@@ -1186,7 +1186,7 @@
 "trailingPE": 10.705999,
 "forwardPE": 21.868427,
 "priceToBook": 3.0570812,
-"dividendYield": 1.25,
+"dividendYield": 1.3,
 "px": 215.94
 },
 "IBE.MC": {
@@ -1200,7 +1200,7 @@
 "trailingPE": 31.135136,
 "forwardPE": 20.68817,
 "priceToBook": 2.9778986,
-"dividendYield": 2.91,
+"dividendYield": 2.95,
 "px": 23.04
 },
 "IBM": {
@@ -1214,7 +1214,7 @@
 "trailingPE": 22.84727,
 "forwardPE": 20.205578,
 "priceToBook": 7.1215425,
-"dividendYield": 2.5,
+"dividendYield": 2.52,
 "px": 267.77
 },
 "IFX.DE": {
@@ -1225,7 +1225,7 @@
 "marketCap": 58776612864,
 "sharesOutstanding": 1300655393,
 "impliedSharesOutstanding": 1300655393,
-"trailingPE": 39.64035,
+"trailingPE": 39.99115,
 "forwardPE": 11.639797,
 "priceToBook": 3.270372,
 "dividendYield": 0.78,
@@ -1242,7 +1242,7 @@
 "trailingPE": 10.910257,
 "forwardPE": 8.556204,
 "priceToBook": 1.452549,
-"dividendYield": 4.37,
+"dividendYield": 4.45,
 "px": 25.53
 },
 "INTC": {
@@ -1270,7 +1270,7 @@
 "trailingPE": 15.360844,
 "forwardPE": 10.419917,
 "priceToBook": 3.9155352,
-"dividendYield": 2.0,
+"dividendYield": 2.05,
 "px": 269.89
 },
 "ISP.MI": {
@@ -1312,7 +1312,7 @@
 "trailingPE": 27.412323,
 "forwardPE": 24.40537,
 "priceToBook": 9.047396,
-"dividendYield": 1.11,
+"dividendYield": 1.12,
 "px": 57.84
 },
 "JNJ": {
@@ -1323,10 +1323,10 @@
 "marketCap": 610253144064,
 "sharesOutstanding": 2407310266,
 "impliedSharesOutstanding": 2407310266,
-"trailingPE": 39.060093,
+"trailingPE": 38.467373,
 "forwardPE": 22.531832,
 "priceToBook": 7.4845,
-"dividendYield": 2.07,
+"dividendYield": 2.11,
 "px": 253.5
 },
 "JPM": {
@@ -1337,10 +1337,10 @@
 "marketCap": 775464615936,
 "sharesOutstanding": 2655609509,
 "impliedSharesOutstanding": 2655609509,
-"trailingPE": 12.404842,
+"trailingPE": 12.248742,
 "forwardPE": 11.388225,
 "priceToBook": 2.2072308,
-"dividendYield": 2.24,
+"dividendYield": 2.26,
 "px": 292.01
 },
 "KER.PA": {
@@ -1352,7 +1352,7 @@
 "sharesOutstanding": 122648328,
 "impliedSharesOutstanding": 122648328,
 "trailingPE": null,
-"forwardPE": 17.677177,
+"forwardPE": 17.829754,
 "priceToBook": 1.2932451,
 "dividendYield": 1.84,
 "px": 152.74
@@ -1368,7 +1368,7 @@
 "trailingPE": 35.404522,
 "forwardPE": 19.818148,
 "priceToBook": 28.153847,
-"dividendYield": 0.68,
+"dividendYield": 0.65,
 "px": 140.91
 },
 "KNIN.SW": {
@@ -1382,7 +1382,7 @@
 "trailingPE": 25.573172,
 "forwardPE": 21.011013,
 "priceToBook": 9.520999,
-"dividendYield": 2.84,
+"dividendYield": 2.86,
 "px": 209.7
 },
 "KO": {
@@ -1396,7 +1396,7 @@
 "trailingPE": 27.313782,
 "forwardPE": 26.35809,
 "priceToBook": 10.721767,
-"dividendYield": 2.27,
+"dividendYield": 2.28,
 "px": 93.14
 },
 "LIN": {
@@ -1410,7 +1410,7 @@
 "trailingPE": 33.259033,
 "forwardPE": 24.945293,
 "priceToBook": 5.681895,
-"dividendYield": 1.28,
+"dividendYield": 1.31,
 "px": 487.91
 },
 "LLY": {
@@ -1421,10 +1421,10 @@
 "marketCap": 1185679540224,
 "sharesOutstanding": 890745031,
 "impliedSharesOutstanding": 890745031,
-"trailingPE": 43.71461,
+"trailingPE": 43.20383,
 "forwardPE": 26.046316,
 "priceToBook": 29.457808,
-"dividendYield": 0.51,
+"dividendYield": 0.6,
 "px": 1331.11
 },
 "LNZ.VI": {
@@ -1480,7 +1480,7 @@
 "trailingPE": 27.551414,
 "forwardPE": 15.090074,
 "priceToBook": 16.604095,
-"dividendYield": 0.76,
+"dividendYield": 0.71,
 "px": 184.87
 },
 "MA": {
@@ -1494,7 +1494,7 @@
 "trailingPE": 33.628468,
 "forwardPE": 27.746704,
 "priceToBook": 82.996254,
-"dividendYield": 0.61,
+"dividendYield": 0.62,
 "px": 642.64
 },
 "MBG.DE": {
@@ -1508,7 +1508,7 @@
 "trailingPE": 6.422807,
 "forwardPE": 6.5276504,
 "priceToBook": 0.36322328,
-"dividendYield": 9.36,
+"dividendYield": 9.39,
 "px": 36.61
 },
 "MC.PA": {
@@ -1533,10 +1533,10 @@
 "marketCap": 196913954816,
 "sharesOutstanding": 705784744,
 "impliedSharesOutstanding": 705784744,
-"trailingPE": 22.445696,
+"trailingPE": 22.072784,
 "forwardPE": 20.45351,
 "priceToBook": -574.0741,
-"dividendYield": 2.69,
+"dividendYield": 2.77,
 "px": 279.0
 },
 "MDLZ": {
@@ -1547,10 +1547,10 @@
 "marketCap": 79228821504,
 "sharesOutstanding": 1265838379,
 "impliedSharesOutstanding": 1265838379,
-"trailingPE": 19.744478,
-"forwardPE": 18.63635,
+"trailingPE": 19.62069,
+"forwardPE": 18.615234,
 "priceToBook": 2.9878747,
-"dividendYield": 3.3,
+"dividendYield": 3.32,
 "px": 62.59
 },
 "MELI": {
@@ -1561,8 +1561,8 @@
 "marketCap": 71907328000,
 "sharesOutstanding": 50696802,
 "impliedSharesOutstanding": 50696802,
-"trailingPE": 37.732906,
-"forwardPE": 26.7797,
+"trailingPE": 37.424274,
+"forwardPE": 26.950003,
 "priceToBook": 8.769181,
 "dividendYield": 0.0,
 "px": 1418.38
@@ -1578,7 +1578,7 @@
 "trailingPE": 23.128965,
 "forwardPE": 19.064919,
 "priceToBook": 6.3613496,
-"dividendYield": 0.32,
+"dividendYield": 0.31,
 "px": 677.91
 },
 "MMK.VI": {
@@ -1592,7 +1592,7 @@
 "trailingPE": null,
 "forwardPE": 9.819494,
 "priceToBook": 0.6327995,
-"dividendYield": 2.92,
+"dividendYield": 2.94,
 "px": 68.0
 },
 "MMM": {
@@ -1603,10 +1603,10 @@
 "marketCap": 92313731072,
 "sharesOutstanding": 516729574,
 "impliedSharesOutstanding": 516729574,
-"trailingPE": 27.150455,
+"trailingPE": 26.664179,
 "forwardPE": 18.029173,
 "priceToBook": 22.367596,
-"dividendYield": 1.72,
+"dividendYield": 1.75,
 "px": 178.65
 },
 "MRK": {
@@ -1620,7 +1620,7 @@
 "trailingPE": 134.27,
 "forwardPE": 14.977184,
 "priceToBook": 7.377878,
-"dividendYield": 2.53,
+"dividendYield": 2.62,
 "px": 134.27
 },
 "MRK.DE": {
@@ -1631,10 +1631,10 @@
 "marketCap": 65216684032,
 "sharesOutstanding": 129242252,
 "impliedSharesOutstanding": 434777878,
-"trailingPE": 33.93665,
+"trailingPE": 33.707867,
 "forwardPE": 16.51975,
 "priceToBook": 2.0711653,
-"dividendYield": 1.45,
+"dividendYield": 1.46,
 "px": 150.0
 },
 "MSFT": {
@@ -1648,7 +1648,7 @@
 "trailingPE": 22.040188,
 "forwardPE": 17.42997,
 "priceToBook": 6.6658773,
-"dividendYield": 0.92,
+"dividendYield": 0.93,
 "px": 422.29
 },
 "MTX.DE": {
@@ -1660,9 +1660,9 @@
 "sharesOutstanding": 53870614,
 "impliedSharesOutstanding": 53870614,
 "trailingPE": 19.269566,
-"forwardPE": 16.02779,
+"forwardPE": 16.006,
 "priceToBook": 3.7567809,
-"dividendYield": 1.04,
+"dividendYield": 1.06,
 "px": 332.4
 },
 "MU": {
@@ -1673,10 +1673,10 @@
 "marketCap": 909978894336,
 "sharesOutstanding": 1134934313,
 "impliedSharesOutstanding": 1134934313,
-"trailingPE": 10.734903,
+"trailingPE": 10.786896,
 "forwardPE": 3.934814,
 "priceToBook": 6.553249,
-"dividendYield": 0.08,
+"dividendYield": 0.07,
 "px": 801.79
 },
 "MUV2.DE": {
@@ -1704,7 +1704,7 @@
 "trailingPE": 11.10584,
 "forwardPE": 9.733177,
 "priceToBook": 1.6493224,
-"dividendYield": 8.38,
+"dividendYield": 8.54,
 "px": 15.215
 },
 "NESN.SW": {
@@ -1718,7 +1718,7 @@
 "trailingPE": 29.875431,
 "forwardPE": 18.069302,
 "priceToBook": 7.600352,
-"dividendYield": 3.54,
+"dividendYield": 3.59,
 "px": 86.34
 },
 "NFLX": {
@@ -1729,7 +1729,7 @@
 "marketCap": 244737032192,
 "sharesOutstanding": 4106325903,
 "impliedSharesOutstanding": 4106325903,
-"trailingPE": 17.478004,
+"trailingPE": 17.225433,
 "forwardPE": 15.861737,
 "priceToBook": 8.356702,
 "dividendYield": 0.0,
@@ -1746,7 +1746,7 @@
 "trailingPE": 16.149038,
 "forwardPE": 24.51628,
 "priceToBook": 3.2729223,
-"dividendYield": 4.75,
+"dividendYield": 4.88,
 "px": 33.59
 },
 "NOKIA.HE": {
@@ -1774,7 +1774,7 @@
 "trailingPE": 31.11271,
 "forwardPE": 15.65698,
 "priceToBook": 7.9847503,
-"dividendYield": 2.84,
+"dividendYield": 2.85,
 "px": 129.74
 },
 "NOW": {
@@ -1799,7 +1799,7 @@
 "marketCap": 2958719975424,
 "sharesOutstanding": 24000000000,
 "impliedSharesOutstanding": 24000000000,
-"trailingPE": 13.728286,
+"trailingPE": 13.241674,
 "forwardPE": 7.4164844,
 "priceToBook": 11.124346,
 "dividendYield": 0.81,
@@ -1816,7 +1816,7 @@
 "trailingPE": 10.203443,
 "forwardPE": 7.1478453,
 "priceToBook": 1.3140922,
-"dividendYield": 4.84,
+"dividendYield": 4.83,
 "px": 65.2
 },
 "OR.PA": {
@@ -1841,10 +1841,10 @@
 "marketCap": 350492721152,
 "sharesOutstanding": 3117708046,
 "impliedSharesOutstanding": 3117708046,
-"trailingPE": 17.456522,
+"trailingPE": 19.1843,
 "forwardPE": 10.35794,
 "priceToBook": 4.2264743,
-"dividendYield": 2.03,
+"dividendYield": 1.78,
 "px": 112.42
 },
 "P911.DE": {
@@ -1858,7 +1858,7 @@
 "trailingPE": 18.9375,
 "forwardPE": 27.307138,
 "priceToBook": 1.8009273,
-"dividendYield": 2.16,
+"dividendYield": 2.18,
 "px": 45.45
 },
 "PAL.VI": {
@@ -1872,7 +1872,7 @@
 "trailingPE": 10.41502,
 "forwardPE": 12.353262,
 "priceToBook": 1.2727009,
-"dividendYield": 3.4,
+"dividendYield": 3.42,
 "px": 26.35
 },
 "PANW": {
@@ -1883,8 +1883,8 @@
 "marketCap": 373776646144,
 "sharesOutstanding": 821000000,
 "impliedSharesOutstanding": 821000000,
-"trailingPE": 784.9483,
-"forwardPE": 92.46069,
+"trailingPE": 798.7193,
+"forwardPE": 92.57293,
 "priceToBook": 13.007714,
 "dividendYield": 0.0,
 "px": 455.27
@@ -1897,10 +1897,10 @@
 "marketCap": 185469075456,
 "sharesOutstanding": 1362741092,
 "impliedSharesOutstanding": 1362741092,
-"trailingPE": 17.29352,
+"trailingPE": 17.119497,
 "forwardPE": 15.851147,
 "priceToBook": 8.327724,
-"dividendYield": 4.26,
+"dividendYield": 4.35,
 "px": 136.1
 },
 "PG": {
@@ -1928,7 +1928,7 @@
 "trailingPE": 12.200873,
 "forwardPE": 12.931957,
 "priceToBook": 9.831104,
-"dividendYield": 8.19,
+"dividendYield": 8.23,
 "px": 558.8
 },
 "PLTR": {
@@ -1956,7 +1956,7 @@
 "trailingPE": 25.855474,
 "forwardPE": 19.66912,
 "priceToBook": -34.782013,
-"dividendYield": 3.52,
+"dividendYield": 3.61,
 "px": 177.11
 },
 "POS.VI": {
@@ -1970,7 +1970,7 @@
 "trailingPE": 10.258621,
 "forwardPE": 9.816673,
 "priceToBook": 1.7426536,
-"dividendYield": 2.9,
+"dividendYield": 2.94,
 "px": 35.7
 },
 "POST.VI": {
@@ -1984,7 +1984,7 @@
 "trailingPE": 18.063583,
 "forwardPE": 15.770881,
 "priceToBook": 3.5414777,
-"dividendYield": 5.77,
+"dividendYield": 5.86,
 "px": 31.25
 },
 "PRX.AS": {
@@ -1998,7 +1998,7 @@
 "trailingPE": 7.0643015,
 "forwardPE": 7.718154,
 "priceToBook": 1.3001149,
-"dividendYield": 0.87,
+"dividendYield": 0.88,
 "px": 31.86
 },
 "QCOM": {
@@ -2012,7 +2012,7 @@
 "trailingPE": 12.378741,
 "forwardPE": 12.946522,
 "priceToBook": 5.5435667,
-"dividendYield": 2.48,
+"dividendYield": 2.34,
 "px": 157.21
 },
 "QIA.DE": {
@@ -2054,7 +2054,7 @@
 "trailingPE": 9.304858,
 "forwardPE": 8.353371,
 "priceToBook": 0.89622796,
-"dividendYield": 2.85,
+"dividendYield": 2.88,
 "px": 55.55
 },
 "RHM.DE": {
@@ -2065,10 +2065,10 @@
 "marketCap": 36905103360,
 "sharesOutstanding": 46668063,
 "impliedSharesOutstanding": 46668063,
-"trailingPE": 27.825474,
+"trailingPE": 26.377584,
 "forwardPE": 17.101828,
 "priceToBook": 6.9090242,
-"dividendYield": 1.44,
+"dividendYield": 1.38,
 "px": 790.8
 },
 "RI.PA": {
@@ -2124,7 +2124,7 @@
 "trailingPE": 58.484848,
 "forwardPE": 16.838886,
 "priceToBook": 1.0841275,
-"dividendYield": 2.04,
+"dividendYield": 2.06,
 "px": 57.9
 },
 "SAF.PA": {
@@ -2150,9 +2150,9 @@
 "sharesOutstanding": 14405887701,
 "impliedSharesOutstanding": 14405887701,
 "trailingPE": 10.975823,
-"forwardPE": 8.004617,
+"forwardPE": 8.047958,
 "priceToBook": 1.2696072,
-"dividendYield": 2.51,
+"dividendYield": 2.54,
 "px": 9.988
 },
 "SAN.PA": {
@@ -2194,7 +2194,7 @@
 "trailingPE": 133.18181,
 "forwardPE": 9.895941,
 "priceToBook": 1.0739287,
-"dividendYield": 2.58,
+"dividendYield": 2.56,
 "px": 29.3
 },
 "SBUX": {
@@ -2208,7 +2208,7 @@
 "trailingPE": 46.151375,
 "forwardPE": 26.994902,
 "priceToBook": -14.956146,
-"dividendYield": 2.41,
+"dividendYield": 2.5,
 "px": 100.61
 },
 "SCMN.SW": {
@@ -2222,7 +2222,7 @@
 "trailingPE": 27.682146,
 "forwardPE": 22.72545,
 "priceToBook": 2.9665506,
-"dividendYield": 3.72,
+"dividendYield": 3.76,
 "px": 691.5
 },
 "SGO.PA": {
@@ -2250,7 +2250,7 @@
 "trailingPE": 22.162436,
 "forwardPE": 16.683544,
 "priceToBook": 2.456397,
-"dividendYield": 2.28,
+"dividendYield": 2.29,
 "px": 43.66
 },
 "SHW": {
@@ -2264,7 +2264,7 @@
 "trailingPE": 30.814169,
 "forwardPE": 25.488445,
 "priceToBook": 20.228893,
-"dividendYield": 0.93,
+"dividendYield": 0.96,
 "px": 334.95
 },
 "SIE.DE": {
@@ -2275,10 +2275,10 @@
 "marketCap": 187652947968,
 "sharesOutstanding": 764214809,
 "impliedSharesOutstanding": 764214809,
-"trailingPE": 22.884438,
-"forwardPE": 18.401184,
+"trailingPE": 22.302452,
+"forwardPE": 18.36128,
 "priceToBook": 2.7280605,
-"dividendYield": 2.12,
+"dividendYield": 2.18,
 "px": 245.55
 },
 "SIKA.SW": {
@@ -2292,7 +2292,7 @@
 "trailingPE": 29.483025,
 "forwardPE": 23.062336,
 "priceToBook": 4.498152,
-"dividendYield": 1.92,
+"dividendYield": 1.94,
 "px": 191.05
 },
 "SLHN.SW": {
@@ -2306,7 +2306,7 @@
 "trailingPE": 20.487806,
 "forwardPE": 18.366394,
 "priceToBook": 4.163937,
-"dividendYield": 3.89,
+"dividendYield": 3.88,
 "px": 940.8
 },
 "SOON.SW": {
@@ -2318,9 +2318,9 @@
 "sharesOutstanding": 59541624,
 "impliedSharesOutstanding": 59541624,
 "trailingPE": 30.665342,
-"forwardPE": 23.905443,
+"forwardPE": 23.859764,
 "priceToBook": 6.5939226,
-"dividendYield": 1.53,
+"dividendYield": 1.52,
 "px": 308.8
 },
 "SREN.SW": {
@@ -2331,10 +2331,10 @@
 "marketCap": 43574370304,
 "sharesOutstanding": 294919585,
 "impliedSharesOutstanding": 294919585,
-"trailingPE": 11.339217,
+"trailingPE": 11.270023,
 "forwardPE": 11.720522,
 "priceToBook": 2.1511219,
-"dividendYield": 4.26,
+"dividendYield": 4.23,
 "px": 147.75
 },
 "SRT3.DE": {
@@ -2376,7 +2376,7 @@
 "trailingPE": 13.619633,
 "forwardPE": 12.941724,
 "priceToBook": 2.344146,
-"dividendYield": 2.58,
+"dividendYield": 2.61,
 "px": 111.0
 },
 "SU.PA": {
@@ -2404,7 +2404,7 @@
 "trailingPE": 55.57062,
 "forwardPE": 22.068111,
 "priceToBook": 3.613785,
-"dividendYield": 1.25,
+"dividendYield": 1.26,
 "px": 98.36
 },
 "TKA.VI": {
@@ -2418,7 +2418,7 @@
 "trailingPE": 8.636364,
 "forwardPE": 7.8644557,
 "priceToBook": 1.0173727,
-"dividendYield": 4.89,
+"dividendYield": 4.91,
 "px": 8.55
 },
 "TMO": {
@@ -2432,7 +2432,7 @@
 "trailingPE": 36.83808,
 "forwardPE": 25.136326,
 "priceToBook": 4.725739,
-"dividendYield": 0.28,
+"dividendYield": 0.27,
 "px": 698.45
 },
 "TMUS": {
@@ -2446,7 +2446,7 @@
 "trailingPE": 15.179312,
 "forwardPE": 10.719062,
 "priceToBook": 2.9081883,
-"dividendYield": 2.97,
+"dividendYield": 3.04,
 "px": 154.07
 },
 "TRV": {
@@ -2460,7 +2460,7 @@
 "trailingPE": 9.840476,
 "forwardPE": 11.929858,
 "priceToBook": 2.6286147,
-"dividendYield": 1.33,
+"dividendYield": 1.34,
 "px": 371.97
 },
 "TSLA": {
@@ -2499,10 +2499,10 @@
 "marketCap": 249696878592,
 "sharesOutstanding": 913770316,
 "impliedSharesOutstanding": 913770316,
-"trailingPE": 35.813892,
+"trailingPE": 35.442284,
 "forwardPE": 23.21117,
 "priceToBook": 13.01858,
-"dividendYield": 2.32,
+"dividendYield": 2.23,
 "px": 273.26
 },
 "UBSG.SW": {
@@ -2513,10 +2513,10 @@
 "marketCap": 109180116992,
 "sharesOutstanding": 3030255878,
 "impliedSharesOutstanding": 3030255878,
-"trailingPE": 14.950207,
+"trailingPE": 15.012499,
 "forwardPE": 9.861101,
 "priceToBook": 1.494722,
-"dividendYield": 2.38,
+"dividendYield": 2.4,
 "px": 36.03
 },
 "UCG.MI": {
@@ -2541,10 +2541,10 @@
 "marketCap": 303644147712,
 "sharesOutstanding": 896022611,
 "impliedSharesOutstanding": 896022611,
-"trailingPE": 19.464676,
-"forwardPE": 14.562426,
+"trailingPE": 19.342466,
+"forwardPE": 14.387793,
 "priceToBook": 3.0953033,
-"dividendYield": 2.73,
+"dividendYield": 2.74,
 "px": 338.88
 },
 "UQA.VI": {
@@ -2558,7 +2558,7 @@
 "trailingPE": 13.972602,
 "forwardPE": 12.40891,
 "priceToBook": 1.9119024,
-"dividendYield": 3.54,
+"dividendYield": 3.53,
 "px": 20.4
 },
 "V": {
@@ -2572,7 +2572,7 @@
 "trailingPE": 34.006493,
 "forwardPE": 24.442837,
 "priceToBook": 21.858402,
-"dividendYield": 0.73,
+"dividendYield": 0.74,
 "px": 418.96
 },
 "VER.VI": {
@@ -2586,7 +2586,7 @@
 "trailingPE": 24.530685,
 "forwardPE": 15.434902,
 "priceToBook": 2.4506798,
-"dividendYield": 2.91,
+"dividendYield": 2.94,
 "px": 67.95
 },
 "VIG.VI": {
@@ -2600,7 +2600,7 @@
 "trailingPE": 7.541744,
 "forwardPE": 9.850617,
 "priceToBook": 1.4577992,
-"dividendYield": 2.16,
+"dividendYield": 2.13,
 "px": 81.3
 },
 "VNA.DE": {
@@ -2614,7 +2614,7 @@
 "trailingPE": 9.788043,
 "forwardPE": 10.588948,
 "priceToBook": 0.5581208,
-"dividendYield": 6.69,
+"dividendYield": 6.89,
 "px": 18.01
 },
 "VOE.VI": {
@@ -2628,7 +2628,7 @@
 "trailingPE": 10.841751,
 "forwardPE": 6.704325,
 "priceToBook": 0.70635724,
-"dividendYield": 2.29,
+"dividendYield": 2.33,
 "px": 32.2
 },
 "VOW3.DE": {
@@ -2639,10 +2639,10 @@
 "marketCap": 32393701376,
 "sharesOutstanding": 206205445,
 "impliedSharesOutstanding": 501295263,
-"trailingPE": 30.625595,
-"forwardPE": 3.6347787,
+"trailingPE": 29.642202,
+"forwardPE": 3.8559377,
 "priceToBook": 0.1897463,
-"dividendYield": 7.92,
+"dividendYield": 7.89,
 "px": 64.62
 },
 "VRTX": {
@@ -2670,7 +2670,7 @@
 "trailingPE": 12.139594,
 "forwardPE": 9.008144,
 "priceToBook": 1.8704052,
-"dividendYield": 5.83,
+"dividendYield": 5.92,
 "px": 47.83
 },
 "WFC": {
@@ -2684,7 +2684,7 @@
 "trailingPE": 10.412342,
 "forwardPE": 9.29137,
 "priceToBook": 1.4045177,
-"dividendYield": 2.7,
+"dividendYield": 2.69,
 "px": 74.24
 },
 "WIE.VI": {
@@ -2698,7 +2698,7 @@
 "trailingPE": 24.625,
 "forwardPE": 12.978824,
 "priceToBook": 0.57698745,
-"dividendYield": 6.81,
+"dividendYield": 6.89,
 "px": 13.79
 },
 "WKL.AS": {
@@ -2712,7 +2712,7 @@
 "trailingPE": 16.14359,
 "forwardPE": 15.064484,
 "priceToBook": 22.426977,
-"dividendYield": 2.73,
+"dividendYield": 2.75,
 "px": 94.44
 },
 "WMT": {
@@ -2726,7 +2726,7 @@
 "trailingPE": 43.27174,
 "forwardPE": 36.9947,
 "priceToBook": 9.65559,
-"dividendYield": 0.81,
+"dividendYield": 0.83,
 "px": 119.43
 },
 "XOM": {
@@ -2740,7 +2740,7 @@
 "trailingPE": 15.594479,
 "forwardPE": 12.042898,
 "priceToBook": 2.2545543,
-"dividendYield": 2.83,
+"dividendYield": 2.91,
 "px": 146.9
 },
 "ZAL.DE": {
@@ -2768,7 +2768,7 @@
 "trailingPE": 16.851238,
 "forwardPE": 14.942867,
 "priceToBook": 3.7654316,
-"dividendYield": 4.56,
+"dividendYield": 4.54,
 "px": 660.4
 }
 }
