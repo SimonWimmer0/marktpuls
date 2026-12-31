@@ -4,14 +4,14 @@
 "longName": "Apple Inc.",
 "sector": "Technology",
 "currency": "USD",
-"marketCap": 4921178456064,
+"marketCap": 4940651560960,
 "sharesOutstanding": 14532182000,
 "impliedSharesOutstanding": 14532182000,
-"trailingPE": 37.710472,
-"forwardPE": 32.028934,
-"priceToBook": 43.905098,
-"dividendYield": 0.31,
-"px": 338.64
+"trailingPE": 37.85969,
+"forwardPE": 32.155674,
+"priceToBook": 44.07883,
+"dividendYield": 0.32,
+"px": 339.98
 },
 "ABBN.SW": {
 "shortName": "ABB LTD N",
@@ -21,8 +21,8 @@
 "marketCap": 127062507520,
 "sharesOutstanding": 1801794006,
 "impliedSharesOutstanding": 1801794006,
-"trailingPE": 32.054543,
-"forwardPE": 23.254599,
+"trailingPE": 32.200912,
+"forwardPE": 23.51022,
 "priceToBook": 9.324473,
 "dividendYield": 1.33,
 "px": 70.52
@@ -32,112 +32,112 @@
 "longName": "AbbVie Inc.",
 "sector": "Healthcare",
 "currency": "USD",
-"marketCap": 517443125248,
+"marketCap": 516126244864,
 "sharesOutstanding": 1767616306,
 "impliedSharesOutstanding": 1767616306,
-"trailingPE": 50.298107,
-"forwardPE": 18.03145,
-"priceToBook": -112.894325,
-"dividendYield": 2.35,
-"px": 292.735
+"trailingPE": 50.1701,
+"forwardPE": 17.98556,
+"priceToBook": -112.60702,
+"dividendYield": 2.37,
+"px": 291.99
 },
 "ABI.BR": {
 "shortName": "AB INBEV",
 "longName": "Anheuser-Busch InBev SA/NV",
 "sector": "Consumer Defensive",
 "currency": "EUR",
-"marketCap": 137720889344,
+"marketCap": 136342487040,
 "sharesOutstanding": 1747086968,
 "impliedSharesOutstanding": 1969128947,
-"trailingPE": 16.534279,
-"forwardPE": 16.344275,
-"priceToBook": 1.6567981,
-"dividendYield": 2.02,
-"px": 69.94
+"trailingPE": 16.368793,
+"forwardPE": 16.18069,
+"priceToBook": 1.6402159,
+"dividendYield": 2.0,
+"px": 69.24
 },
 "ABT": {
 "shortName": "Abbott Laboratories",
 "longName": "Abbott Laboratories",
 "sector": "Healthcare",
 "currency": "USD",
-"marketCap": 192920977408,
+"marketCap": 193007583232,
 "sharesOutstanding": 1731941601,
 "impliedSharesOutstanding": 1731941601,
-"trailingPE": 41.56343,
-"forwardPE": 18.779684,
-"priceToBook": 3.7808025,
-"dividendYield": 2.51,
-"px": 111.39
+"trailingPE": 41.58209,
+"forwardPE": 18.788115,
+"priceToBook": 3.7824996,
+"dividendYield": 2.4,
+"px": 111.44
 },
 "ACN": {
 "shortName": "Accenture plc",
 "longName": "Accenture plc",
 "sector": "Technology",
 "currency": "USD",
-"marketCap": 136049647616,
+"marketCap": 136388780032,
 "sharesOutstanding": 589789314,
 "impliedSharesOutstanding": 589789314,
-"trailingPE": 16.383167,
-"forwardPE": 14.733093,
-"priceToBook": 4.2747674,
+"trailingPE": 16.424006,
+"forwardPE": 14.769817,
+"priceToBook": 4.285423,
 "dividendYield": 2.96,
-"px": 230.675
+"px": 231.25
 },
 "AD.AS": {
 "shortName": "KONINKLIJKE AHOLD DELHAIZE N.V.",
 "longName": "Koninklijke Ahold Delhaize N.V.",
 "sector": "Consumer Defensive",
 "currency": "EUR",
-"marketCap": 31873665024,
+"marketCap": 31768905728,
 "sharesOutstanding": 873011999,
 "impliedSharesOutstanding": 873011999,
-"trailingPE": 14.151162,
-"forwardPE": 12.580631,
-"priceToBook": 2.197412,
-"dividendYield": 3.42,
-"px": 36.51
+"trailingPE": 14.104651,
+"forwardPE": 12.539282,
+"priceToBook": 2.1901896,
+"dividendYield": 3.4,
+"px": 36.39
 },
 "ADBE": {
 "shortName": "Adobe Inc.",
 "longName": "Adobe Inc.",
 "sector": "Technology",
 "currency": "USD",
-"marketCap": 78556127232,
+"marketCap": 78536663040,
 "sharesOutstanding": 389200000,
 "impliedSharesOutstanding": 389200000,
-"trailingPE": 11.047619,
-"forwardPE": 6.5520234,
-"priceToBook": 6.423116,
+"trailingPE": 11.044882,
+"forwardPE": 6.552206,
+"priceToBook": 6.421525,
 "dividendYield": 0.0,
-"px": 201.84
+"px": 201.79
 },
 "ADI": {
 "shortName": "Analog Devices, Inc.",
 "longName": "Analog Devices, Inc.",
 "sector": "Technology",
 "currency": "USD",
-"marketCap": 170338926592,
+"marketCap": 171137744896,
 "sharesOutstanding": 482676413,
 "impliedSharesOutstanding": 482676413,
-"trailingPE": 34.564644,
-"forwardPE": 17.82814,
-"priceToBook": 5.023487,
-"dividendYield": 1.23,
-"px": 352.905
+"trailingPE": 34.726738,
+"forwardPE": 17.911747,
+"priceToBook": 5.0470457,
+"dividendYield": 1.24,
+"px": 354.56
 },
 "ADP": {
 "shortName": "Automatic Data Processing, Inc.",
 "longName": "Automatic Data Processing, Inc.",
 "sector": "Technology",
 "currency": "USD",
-"marketCap": 126966472704,
+"marketCap": 126919106560,
 "sharesOutstanding": 394759432,
 "impliedSharesOutstanding": 394759432,
-"trailingPE": 28.513298,
-"forwardPE": 23.784752,
-"priceToBook": 24.986794,
+"trailingPE": 28.50266,
+"forwardPE": 23.775877,
+"priceToBook": 24.977472,
 "dividendYield": 2.36,
-"px": 321.63
+"px": 321.51
 },
 "ADS.DE": {
 "shortName": "adidas AG                     N",
@@ -150,7 +150,7 @@
 "trailingPE": 17.853289,
 "forwardPE": 14.101596,
 "priceToBook": 4.5617423,
-"dividendYield": 1.7,
+"dividendYield": 1.71,
 "px": 165.5
 },
 "ADYEN.AS": {
@@ -158,28 +158,28 @@
 "longName": "Adyen N.V.",
 "sector": "Technology",
 "currency": "EUR",
-"marketCap": 26705408000,
+"marketCap": 26658058240,
 "sharesOutstanding": 31566677,
 "impliedSharesOutstanding": 31566677,
-"trailingPE": 23.777401,
-"forwardPE": 18.886526,
-"priceToBook": 4.519617,
+"trailingPE": 23.735243,
+"forwardPE": 18.853039,
+"priceToBook": 4.5116034,
 "dividendYield": 0.0,
-"px": 846.0
+"px": 844.5
 },
 "AI.PA": {
 "shortName": "AIR LIQUIDE",
 "longName": "L'Air Liquide S.A.",
 "sector": "Basic Materials",
 "currency": "EUR",
-"marketCap": 118085099520,
+"marketCap": 117781078016,
 "sharesOutstanding": 633367813,
 "impliedSharesOutstanding": 633367813,
-"trailingPE": 33.592793,
-"forwardPE": 26.03769,
-"priceToBook": 4.474954,
+"trailingPE": 33.506306,
+"forwardPE": 25.970654,
+"priceToBook": 4.4634333,
 "dividendYield": 1.8,
-"px": 186.44
+"px": 185.96
 },
 "AIR.DE": {
 "shortName": "Airbus SE                     A",
@@ -189,7 +189,7 @@
 "marketCap": 164141367296,
 "sharesOutstanding": 789141199,
 "impliedSharesOutstanding": 789141199,
-"trailingPE": 26.666666,
+"trailingPE": 26.804123,
 "forwardPE": 43.4238,
 "priceToBook": 6.1380467,
 "dividendYield": 1.53,
@@ -200,14 +200,14 @@
 "longName": "Airbus SE",
 "sector": "Industrials",
 "currency": "EUR",
-"marketCap": 165364531200,
+"marketCap": 164851580928,
 "sharesOutstanding": 789141199,
 "impliedSharesOutstanding": 789141199,
-"trailingPE": 26.865385,
-"forwardPE": 24.676893,
-"priceToBook": 6.1837873,
+"trailingPE": 26.78205,
+"forwardPE": 24.600348,
+"priceToBook": 6.1646056,
 "dividendYield": 1.53,
-"px": 209.55
+"px": 208.9
 },
 "ALC.SW": {
 "shortName": "ALCON N",
@@ -231,7 +231,7 @@
 "marketCap": 181445836800,
 "sharesOutstanding": 373038309,
 "impliedSharesOutstanding": 373038309,
-"trailingPE": 15.93709,
+"trailingPE": 15.905821,
 "forwardPE": 14.562613,
 "priceToBook": 3.0021725,
 "dividendYield": 3.52,
@@ -242,56 +242,56 @@
 "longName": "Applied Materials, Inc.",
 "sector": "Technology",
 "currency": "USD",
-"marketCap": 227834085376,
+"marketCap": 229156454400,
 "sharesOutstanding": 787127571,
 "impliedSharesOutstanding": 787127571,
-"trailingPE": 23.437246,
-"forwardPE": 11.673561,
-"priceToBook": 8.759003,
-"dividendYield": 0.71,
-"px": 289.45
+"trailingPE": 23.573278,
+"forwardPE": 11.741315,
+"priceToBook": 8.80984,
+"dividendYield": 0.73,
+"px": 291.13
 },
 "AMD": {
 "shortName": "Advanced Micro Devices, Inc.",
 "longName": "Advanced Micro Devices, Inc.",
 "sector": "Technology",
 "currency": "USD",
-"marketCap": 781182697472,
+"marketCap": 782928773120,
 "sharesOutstanding": 1655065573,
 "impliedSharesOutstanding": 1655065573,
-"trailingPE": 100.85364,
-"forwardPE": 26.737564,
-"priceToBook": 11.318553,
+"trailingPE": 101.07906,
+"forwardPE": 26.797327,
+"priceToBook": 11.343852,
 "dividendYield": 0.0,
-"px": 471.995
+"px": 473.05
 },
 "AMGN": {
 "shortName": "Amgen Inc.",
 "longName": "Amgen Inc.",
 "sector": "Healthcare",
 "currency": "USD",
-"marketCap": 256278462464,
+"marketCap": 255791644672,
 "sharesOutstanding": 540911490,
 "impliedSharesOutstanding": 540911490,
-"trailingPE": 27.466087,
-"forwardPE": 18.814638,
-"priceToBook": 17.855959,
-"dividendYield": 2.22,
-"px": 473.79
+"trailingPE": 27.413914,
+"forwardPE": 18.778898,
+"priceToBook": 17.82204,
+"dividendYield": 2.23,
+"px": 472.89
 },
 "AMZN": {
 "shortName": "Amazon.com, Inc.",
 "longName": "Amazon.com, Inc.",
 "sector": "Consumer Cyclical",
 "currency": "USD",
-"marketCap": 2928305766400,
+"marketCap": 2939443478528,
 "sharesOutstanding": 10813138306,
 "impliedSharesOutstanding": 10813138306,
-"trailingPE": 21.892483,
-"forwardPE": 24.7737,
-"priceToBook": 4.771394,
+"trailingPE": 21.975748,
+"forwardPE": 24.867926,
+"priceToBook": 4.7895412,
 "dividendYield": 0.0,
-"px": 270.81
+"px": 271.84
 },
 "ANDR.VI": {
 "shortName": "Andritz AG",
@@ -304,7 +304,7 @@
 "trailingPE": 17.709612,
 "forwardPE": 14.410876,
 "priceToBook": 3.2871513,
-"dividendYield": 3.1,
+"dividendYield": 3.12,
 "px": 86.6
 },
 "ARM": {
@@ -312,28 +312,28 @@
 "longName": "Arm Holdings plc",
 "sector": "Technology",
 "currency": "USD",
-"marketCap": 186335150080,
+"marketCap": 187677999104,
 "sharesOutstanding": 1070000000,
 "impliedSharesOutstanding": 1070000000,
-"trailingPE": 200.16667,
-"forwardPE": 56.30167,
-"priceToBook": 20.504534,
+"trailingPE": 201.60919,
+"forwardPE": 56.707413,
+"priceToBook": 20.652302,
 "dividendYield": 0.0,
-"px": 174.145
+"px": 175.4
 },
 "ASML.AS": {
 "shortName": "ASML HOLDING",
 "longName": "ASML Holding N.V.",
 "sector": "Technology",
 "currency": "EUR",
-"marketCap": 498961776640,
+"marketCap": 499115950080,
 "sharesOutstanding": 385417742,
 "impliedSharesOutstanding": 385417742,
-"trailingPE": 37.00972,
-"forwardPE": 22.70161,
-"priceToBook": 22.478426,
+"trailingPE": 37.021156,
+"forwardPE": 22.708626,
+"priceToBook": 22.485373,
 "dividendYield": 0.58,
-"px": 1294.6
+"px": 1295.0
 },
 "ATS.VI": {
 "shortName": "AT&S Austria Tech.&Systemtech.",
@@ -354,56 +354,56 @@
 "longName": "Broadcom Inc.",
 "sector": "Technology",
 "currency": "USD",
-"marketCap": 1877328134144,
+"marketCap": 1883403714560,
 "sharesOutstanding": 4783976303,
 "impliedSharesOutstanding": 4783976303,
-"trailingPE": 42.150375,
-"forwardPE": 12.737373,
-"priceToBook": 16.689491,
-"dividendYield": 0.72,
-"px": 392.42
+"trailingPE": 42.286785,
+"forwardPE": 12.778596,
+"priceToBook": 16.743504,
+"dividendYield": 0.73,
+"px": 393.69
 },
 "AXP": {
 "shortName": "American Express Company",
 "longName": "American Express Company",
 "sector": "Financial Services",
 "currency": "USD",
-"marketCap": 202204954624,
+"marketCap": 202151313408,
 "sharesOutstanding": 670552018,
 "impliedSharesOutstanding": 670552018,
-"trailingPE": 16.988731,
-"forwardPE": 14.924516,
-"priceToBook": 5.652402,
-"dividendYield": 1.24,
-"px": 301.55
+"trailingPE": 16.984226,
+"forwardPE": 14.920557,
+"priceToBook": 5.6509027,
+"dividendYield": 1.26,
+"px": 301.47
 },
 "BA": {
 "shortName": "Boeing Company (The)",
 "longName": "The Boeing Company",
 "sector": "Industrials",
 "currency": "USD",
-"marketCap": 127608209408,
+"marketCap": 127259533312,
 "sharesOutstanding": 792449940,
 "impliedSharesOutstanding": 792449940,
-"trailingPE": 16.618164,
-"forwardPE": 77.80656,
-"priceToBook": 19.495157,
+"trailingPE": 16.572756,
+"forwardPE": 77.593956,
+"priceToBook": 19.441887,
 "dividendYield": 0.0,
-"px": 161.03
+"px": 160.59
 },
 "BAC": {
 "shortName": "Bank of America Corporation",
 "longName": "Bank of America Corporation",
 "sector": "Financial Services",
 "currency": "USD",
-"marketCap": 322412249088,
+"marketCap": 322239758336,
 "sharesOutstanding": 6900209006,
 "impliedSharesOutstanding": 6900209006,
-"trailingPE": 11.151551,
-"forwardPE": 9.070737,
-"priceToBook": 1.1902941,
-"dividendYield": 2.71,
-"px": 46.725
+"trailingPE": 11.145585,
+"forwardPE": 9.065885,
+"priceToBook": 1.1896573,
+"dividendYield": 2.74,
+"px": 46.7
 },
 "BAS.DE": {
 "shortName": "BASF SE                       N",
@@ -413,10 +413,10 @@
 "marketCap": 43769270272,
 "sharesOutstanding": 860921903,
 "impliedSharesOutstanding": 860921903,
-"trailingPE": 22.595556,
+"trailingPE": 22.495575,
 "forwardPE": 16.01169,
 "priceToBook": 1.1919163,
-"dividendYield": 4.45,
+"dividendYield": 4.44,
 "px": 50.84
 },
 "BAYN.DE": {
@@ -438,14 +438,14 @@
 "longName": "Banco Bilbao Vizcaya Argentaria, S.A.",
 "sector": "Financial Services",
 "currency": "EUR",
-"marketCap": 119305142272,
+"marketCap": 119141646336,
 "sharesOutstanding": 5450212398,
 "impliedSharesOutstanding": 5450212398,
-"trailingPE": 11.168366,
-"forwardPE": 9.294288,
-"priceToBook": 2.0774415,
-"dividendYield": 4.44,
-"px": 21.89
+"trailingPE": 11.153061,
+"forwardPE": 9.28155,
+"priceToBook": 2.0745945,
+"dividendYield": 4.43,
+"px": 21.86
 },
 "BEI.DE": {
 "shortName": "BEIERSDORF AG                 I",
@@ -458,7 +458,7 @@
 "trailingPE": 17.646511,
 "forwardPE": 19.135136,
 "priceToBook": 1.838579,
-"dividendYield": 1.31,
+"dividendYield": 1.32,
 "px": 75.88
 },
 "BG.VI": {
@@ -472,7 +472,7 @@
 "trailingPE": 13.394576,
 "forwardPE": 9.4318,
 "priceToBook": 2.6425712,
-"dividendYield": 4.1,
+"dividendYield": 4.08,
 "px": 153.1
 },
 "BKNG": {
@@ -486,7 +486,7 @@
 "trailingPE": 15.919739,
 "forwardPE": 11.996368,
 "priceToBook": -10.521864,
-"dividendYield": 1.13,
+"dividendYield": 1.14,
 "px": 146.78
 },
 "BMW.DE": {
@@ -497,10 +497,10 @@
 "marketCap": 34287550464,
 "sharesOutstanding": 546502184,
 "impliedSharesOutstanding": 546502184,
-"trailingPE": 6.205737,
+"trailingPE": 6.199605,
 "forwardPE": 8.175339,
 "priceToBook": 0.38563666,
-"dividendYield": 7.1,
+"dividendYield": 7.02,
 "px": 62.74
 },
 "BN.PA": {
@@ -508,28 +508,28 @@
 "longName": "Danone S.A.",
 "sector": "Consumer Defensive",
 "currency": "EUR",
-"marketCap": 42631159808,
+"marketCap": 42438660096,
 "sharesOutstanding": 641648983,
 "impliedSharesOutstanding": 641648983,
-"trailingPE": 22.073092,
-"forwardPE": 15.876391,
-"priceToBook": 2.4272094,
-"dividendYield": 3.35,
-"px": 66.44
+"trailingPE": 21.900661,
+"forwardPE": 15.804704,
+"priceToBook": 2.4162498,
+"dividendYield": 3.39,
+"px": 66.14
 },
 "BNP.PA": {
 "shortName": "BNP PARIBAS ACT.A",
 "longName": "BNP Paribas SA",
 "sector": "Financial Services",
 "currency": "EUR",
-"marketCap": 106344882176,
+"marketCap": 105698246656,
 "sharesOutstanding": 1096000000,
 "impliedSharesOutstanding": 1096000000,
-"trailingPE": 8.489063,
-"forwardPE": 7.4925776,
-"priceToBook": 0.8762677,
-"dividendYield": 6.67,
-"px": 97.03
+"trailingPE": 8.437446,
+"forwardPE": 7.4470186,
+"priceToBook": 0.8709395,
+"dividendYield": 6.66,
+"px": 96.44
 },
 "BNR.DE": {
 "shortName": "Brenntag SE                   N",
@@ -550,14 +550,14 @@
 "longName": "Berkshire Hathaway Inc.",
 "sector": "Financial Services",
 "currency": "USD",
-"marketCap": 1256844427264,
+"marketCap": 1256355659776,
 "sharesOutstanding": 1403805594,
 "impliedSharesOutstanding": 2124519233,
-"trailingPE": 16.557236,
-"forwardPE": 25.928032,
-"priceToBook": 0.001102863,
+"trailingPE": 16.550797,
+"forwardPE": 25.91795,
+"priceToBook": 0.0011024341,
 "dividendYield": 0.0,
-"px": 591.59
+"px": 591.36
 },
 "CAI.VI": {
 "shortName": "CA Immobilien Anlagen AG",
@@ -570,7 +570,7 @@
 "trailingPE": 28.787878,
 "forwardPE": 16.450216,
 "priceToBook": 0.7031308,
-"dividendYield": 4.75,
+"dividendYield": 4.74,
 "px": 19.0
 },
 "CAT": {
@@ -578,14 +578,14 @@
 "longName": "Caterpillar Inc.",
 "sector": "Industrials",
 "currency": "USD",
-"marketCap": 261981831168,
+"marketCap": 262713966592,
 "sharesOutstanding": 457594174,
 "impliedSharesOutstanding": 457594174,
-"trailingPE": 22.469389,
-"forwardPE": 17.785725,
-"priceToBook": 12.194769,
-"dividendYield": 1.12,
-"px": 572.52
+"trailingPE": 22.532183,
+"forwardPE": 17.83543,
+"priceToBook": 12.228848,
+"dividendYield": 1.14,
+"px": 574.12
 },
 "CBK.DE": {
 "shortName": "Commerzbank AG                I",
@@ -598,7 +598,7 @@
 "trailingPE": 12.013938,
 "forwardPE": 8.925359,
 "priceToBook": 1.3999757,
-"dividendYield": 3.22,
+"dividendYield": 3.19,
 "px": 34.48
 },
 "CEG": {
@@ -606,14 +606,14 @@
 "longName": "Constellation Energy Corporation",
 "sector": "Utilities",
 "currency": "USD",
-"marketCap": 94321655808,
+"marketCap": 95282388992,
 "sharesOutstanding": 351608504,
 "impliedSharesOutstanding": 351608504,
-"trailingPE": 21.564116,
-"forwardPE": 20.048563,
-"priceToBook": 2.883374,
-"dividendYield": 0.61,
-"px": 268.2576
+"trailingPE": 21.783762,
+"forwardPE": 20.252771,
+"priceToBook": 2.9127433,
+"dividendYield": 0.63,
+"px": 270.99
 },
 "CFR.SW": {
 "shortName": "RICHEMONT N",
@@ -624,9 +624,9 @@
 "sharesOutstanding": 534182089,
 "impliedSharesOutstanding": 587940297,
 "trailingPE": 25.16692,
-"forwardPE": 20.432322,
+"forwardPE": 20.375834,
 "priceToBook": 4.5017667,
-"dividendYield": 1.98,
+"dividendYield": 1.99,
 "px": 165.85
 },
 "CMCSA": {
@@ -634,14 +634,14 @@
 "longName": "Comcast Corporation",
 "sector": "Communication Services",
 "currency": "USD",
-"marketCap": 96942465024,
+"marketCap": 97191043072,
 "sharesOutstanding": 3541561960,
 "impliedSharesOutstanding": 3551006335,
-"trailingPE": 8.63924,
-"forwardPE": 7.7263565,
-"priceToBook": 1.0471405,
-"dividendYield": 4.8,
-"px": 27.3
+"trailingPE": 8.661392,
+"forwardPE": 7.746168,
+"priceToBook": 1.0498255,
+"dividendYield": 4.82,
+"px": 27.37
 },
 "CON.DE": {
 "shortName": "CONTINENTAL AG                I",
@@ -654,7 +654,7 @@
 "trailingPE": 19.974684,
 "forwardPE": 11.769532,
 "priceToBook": 3.396324,
-"dividendYield": 3.44,
+"dividendYield": 3.45,
 "px": 78.9
 },
 "COST": {
@@ -662,14 +662,14 @@
 "longName": "Costco Wholesale Corporation",
 "sector": "Consumer Defensive",
 "currency": "USD",
-"marketCap": 466845007872,
+"marketCap": 467661553664,
 "sharesOutstanding": 443773236,
 "impliedSharesOutstanding": 443773236,
-"trailingPE": 47.992245,
-"forwardPE": 41.97167,
-"priceToBook": 19.562443,
+"trailingPE": 48.076183,
+"forwardPE": 42.04508,
+"priceToBook": 19.596659,
 "dividendYield": 0.56,
-"px": 1051.99
+"px": 1053.83
 },
 "CPI.VI": {
 "shortName": "CPI Europe AG",
@@ -690,70 +690,70 @@
 "longName": "Salesforce, Inc.",
 "sector": "Technology",
 "currency": "USD",
-"marketCap": 122211868672,
+"marketCap": 121748201472,
 "sharesOutstanding": 796000000,
 "impliedSharesOutstanding": 796000000,
-"trailingPE": 13.683824,
-"forwardPE": 9.534231,
-"priceToBook": 2.983473,
-"dividendYield": 1.13,
-"px": 153.5325
+"trailingPE": 13.6319065,
+"forwardPE": 9.498058,
+"priceToBook": 2.9721537,
+"dividendYield": 1.15,
+"px": 152.95
 },
 "CRWD": {
 "shortName": "CrowdStrike Holdings, Inc.",
 "longName": "CrowdStrike Holdings, Inc.",
 "sector": "Technology",
 "currency": "USD",
-"marketCap": 280445911040,
+"marketCap": 280425332736,
 "sharesOutstanding": 1030596521,
 "impliedSharesOutstanding": 1030596521,
-"trailingPE": 2267.6667,
-"forwardPE": 163.95734,
-"priceToBook": 47.432457,
+"trailingPE": 2267.5,
+"forwardPE": 163.9453,
+"priceToBook": 47.42897,
 "dividendYield": 0.0,
-"px": 272.12
+"px": 272.1
 },
 "CS.PA": {
 "shortName": "AXA",
 "longName": "AXA SA",
 "sector": "Financial Services",
 "currency": "EUR",
-"marketCap": 99868549120,
+"marketCap": 99502284800,
 "sharesOutstanding": 2034811491,
 "impliedSharesOutstanding": 2034811491,
-"trailingPE": 13.229111,
-"forwardPE": 10.940558,
-"priceToBook": 2.2217193,
-"dividendYield": 4.74,
-"px": 49.08
+"trailingPE": 13.1805935,
+"forwardPE": 10.900434,
+"priceToBook": 2.2135713,
+"dividendYield": 4.73,
+"px": 48.9
 },
 "CSCO": {
 "shortName": "Cisco Systems, Inc.",
 "longName": "Cisco Systems, Inc.",
 "sector": "Technology",
 "currency": "USD",
-"marketCap": 538932641792,
+"marketCap": 541613555712,
 "sharesOutstanding": 3942448184,
 "impliedSharesOutstanding": 3942448184,
-"trailingPE": 36.35638,
-"forwardPE": 22.59747,
-"priceToBook": 10.42318,
-"dividendYield": 1.24,
-"px": 136.7
+"trailingPE": 36.537235,
+"forwardPE": 22.709879,
+"priceToBook": 10.475029,
+"dividendYield": 1.22,
+"px": 137.38
 },
 "CVX": {
 "shortName": "Chevron Corporation",
 "longName": "Chevron Corporation",
 "sector": "Energy",
 "currency": "USD",
-"marketCap": 416651182080,
+"marketCap": 415851151360,
 "sharesOutstanding": 1951253686,
 "impliedSharesOutstanding": 1951253686,
-"trailingPE": 15.37293,
-"forwardPE": 13.137971,
-"priceToBook": 2.1440692,
-"dividendYield": 3.31,
-"px": 213.53
+"trailingPE": 15.343411,
+"forwardPE": 13.112745,
+"priceToBook": 2.1399522,
+"dividendYield": 3.34,
+"px": 213.12
 },
 "DB1.DE": {
 "shortName": "DEUTSCHE BOERSE AG            N",
@@ -763,10 +763,10 @@
 "marketCap": 58142633984,
 "sharesOutstanding": 178187660,
 "impliedSharesOutstanding": 178187660,
-"trailingPE": 26.944674,
+"trailingPE": 26.900246,
 "forwardPE": 23.479668,
 "priceToBook": 5.3400755,
-"dividendYield": 1.28,
+"dividendYield": 1.29,
 "px": 326.3
 },
 "DBK.DE": {
@@ -780,7 +780,7 @@
 "trailingPE": 9.191176,
 "forwardPE": 7.881443,
 "priceToBook": 0.7296799,
-"dividendYield": 3.24,
+"dividendYield": 3.22,
 "px": 31.25
 },
 "DG.PA": {
@@ -788,14 +788,14 @@
 "longName": "Vinci SA",
 "sector": "Industrials",
 "currency": "EUR",
-"marketCap": 64076611584,
+"marketCap": 63251943424,
 "sharesOutstanding": 549777885,
 "impliedSharesOutstanding": 549777885,
-"trailingPE": 12.935627,
-"forwardPE": 12.434162,
-"priceToBook": 2.1113367,
+"trailingPE": 12.769145,
+"forwardPE": 12.274135,
+"priceToBook": 2.0841637,
 "dividendYield": 4.33,
-"px": 116.55
+"px": 115.05
 },
 "DHL.DE": {
 "shortName": "DHL AG                        N",
@@ -805,10 +805,10 @@
 "marketCap": 65889599488,
 "sharesOutstanding": 1110000000,
 "impliedSharesOutstanding": 1110000000,
-"trailingPE": 17.879519,
+"trailingPE": 17.772455,
 "forwardPE": 14.920946,
 "priceToBook": 2.8163402,
-"dividendYield": 3.21,
+"dividendYield": 3.22,
 "px": 59.36
 },
 "DIS": {
@@ -816,14 +816,14 @@
 "longName": "The Walt Disney Company",
 "sector": "Communication Services",
 "currency": "USD",
-"marketCap": 230088687616,
+"marketCap": 230344884224,
 "sharesOutstanding": 1708029668,
 "impliedSharesOutstanding": 1708029668,
-"trailingPE": 23.927177,
-"forwardPE": 15.667142,
-"priceToBook": 2.0942743,
+"trailingPE": 23.95382,
+"forwardPE": 15.684587,
+"priceToBook": 2.0966063,
 "dividendYield": 1.48,
-"px": 134.71
+"px": 134.86
 },
 "DOC.VI": {
 "shortName": "DO & CO AG",
@@ -836,7 +836,7 @@
 "trailingPE": 22.53001,
 "forwardPE": 18.814558,
 "priceToBook": 5.10845,
-"dividendYield": 1.03,
+"dividendYield": 1.02,
 "px": 244.0
 },
 "DTE.DE": {
@@ -850,7 +850,7 @@
 "trailingPE": 15.790323,
 "forwardPE": 11.51047,
 "priceToBook": 2.2535105,
-"dividendYield": 3.42,
+"dividendYield": 3.41,
 "px": 29.37
 },
 "DTG.DE": {
@@ -864,7 +864,7 @@
 "trailingPE": 26.327868,
 "forwardPE": 10.300749,
 "priceToBook": 1.5593241,
-"dividendYield": 3.97,
+"dividendYield": 3.96,
 "px": 48.18
 },
 "EBS.VI": {
@@ -878,7 +878,7 @@
 "trailingPE": 11.297469,
 "forwardPE": 9.413539,
 "priceToBook": 1.6634567,
-"dividendYield": 0.71,
+"dividendYield": 0.7,
 "px": 107.1
 },
 "EL.PA": {
@@ -886,14 +886,14 @@
 "longName": "EssilorLuxottica Société anonyme",
 "sector": "Healthcare",
 "currency": "EUR",
-"marketCap": 72177729536,
+"marketCap": 71559651328,
 "sharesOutstanding": 457835268,
 "impliedSharesOutstanding": 457835268,
-"trailingPE": 29.857952,
-"forwardPE": 20.343956,
-"priceToBook": 1.847533,
-"dividendYield": 2.55,
-"px": 157.65
+"trailingPE": 29.602272,
+"forwardPE": 20.169746,
+"priceToBook": 1.8317121,
+"dividendYield": 2.54,
+"px": 156.3
 },
 "ENEL.MI": {
 "shortName": "ENEL",
@@ -906,7 +906,7 @@
 "trailingPE": 22.904545,
 "forwardPE": 13.13899,
 "priceToBook": 4.4163013,
-"dividendYield": 4.88,
+"dividendYield": 4.86,
 "px": 10.078
 },
 "ENI.MI": {
@@ -920,7 +920,7 @@
 "trailingPE": 17.19178,
 "forwardPE": 8.515547,
 "priceToBook": 1.3291675,
-"dividendYield": 4.47,
+"dividendYield": 4.46,
 "px": 25.1
 },
 "ENR.DE": {
@@ -934,7 +934,7 @@
 "trailingPE": 32.027462,
 "forwardPE": 15.502847,
 "priceToBook": 10.493327,
-"dividendYield": 0.51,
+"dividendYield": 0.5,
 "px": 139.96
 },
 "EOAN.DE": {
@@ -948,7 +948,7 @@
 "trailingPE": 11.538691,
 "forwardPE": 15.538705,
 "priceToBook": 2.2543318,
-"dividendYield": 2.94,
+"dividendYield": 2.95,
 "px": 19.385
 },
 "EVN.VI": {
@@ -976,7 +976,7 @@
 "trailingPE": 13.739864,
 "forwardPE": 10.776678,
 "priceToBook": 0.82501614,
-"dividendYield": 3.65,
+"dividendYield": 3.67,
 "px": 40.67
 },
 "FRE.DE": {
@@ -990,7 +990,7 @@
 "trailingPE": 18.43617,
 "forwardPE": 13.847014,
 "priceToBook": 1.427787,
-"dividendYield": 2.01,
+"dividendYield": 2.02,
 "px": 51.99
 },
 "G1A.DE": {
@@ -1004,7 +1004,7 @@
 "trailingPE": 26.470589,
 "forwardPE": 18.78385,
 "priceToBook": 4.5555205,
-"dividendYield": 1.79,
+"dividendYield": 1.8,
 "px": 72.0
 },
 "G24.DE": {
@@ -1015,10 +1015,10 @@
 "marketCap": 5988620288,
 "sharesOutstanding": 66540229,
 "impliedSharesOutstanding": 66540229,
-"trailingPE": 19.911505,
+"trailingPE": 19.955652,
 "forwardPE": 18.863455,
 "priceToBook": 5.0861826,
-"dividendYield": 1.65,
+"dividendYield": 1.66,
 "px": 90.0
 },
 "GE": {
@@ -1026,14 +1026,14 @@
 "longName": "GE Aerospace",
 "sector": "Industrials",
 "currency": "USD",
-"marketCap": 361776513024,
+"marketCap": 363150868480,
 "sharesOutstanding": 1033351921,
 "impliedSharesOutstanding": 1033351921,
-"trailingPE": 40.567787,
-"forwardPE": 37.46653,
-"priceToBook": 20.64756,
+"trailingPE": 40.721897,
+"forwardPE": 37.60886,
+"priceToBook": 20.725998,
 "dividendYield": 0.53,
-"px": 350.1
+"px": 351.43
 },
 "GEBN.SW": {
 "shortName": "GEBERIT N",
@@ -1046,7 +1046,7 @@
 "trailingPE": 30.740543,
 "forwardPE": 27.53739,
 "priceToBook": 16.844748,
-"dividendYield": 2.23,
+"dividendYield": 2.24,
 "px": 577.0
 },
 "GILD": {
@@ -1054,14 +1054,14 @@
 "longName": "Gilead Sciences, Inc.",
 "sector": "Healthcare",
 "currency": "USD",
-"marketCap": 204469813248,
+"marketCap": 204147326976,
 "sharesOutstanding": 1240338614,
 "impliedSharesOutstanding": 1240338614,
 "trailingPE": null,
-"forwardPE": 16.283058,
-"priceToBook": 15.688047,
-"dividendYield": 1.98,
-"px": 164.85
+"forwardPE": 16.257376,
+"priceToBook": 15.663303,
+"dividendYield": 1.99,
+"px": 164.59
 },
 "GIVN.SW": {
 "shortName": "GIVAUDAN N",
@@ -1082,42 +1082,42 @@
 "longName": "Alphabet Inc.",
 "sector": "Communication Services",
 "currency": "USD",
-"marketCap": 3454982684672,
+"marketCap": 3467522342912,
 "sharesOutstanding": 5888000000,
 "impliedSharesOutstanding": 12294000000,
-"trailingPE": 14.675196,
-"forwardPE": 18.170368,
-"priceToBook": 5.238601,
+"trailingPE": 14.728459,
+"forwardPE": 18.236317,
+"priceToBook": 5.2576146,
 "dividendYield": 0.31,
-"px": 281.03
+"px": 282.05
 },
 "GS": {
 "shortName": "Goldman Sachs Group, Inc. (The)",
 "longName": "The Goldman Sachs Group, Inc.",
 "sector": "Financial Services",
 "currency": "USD",
-"marketCap": 230819282944,
+"marketCap": 231676428288,
 "sharesOutstanding": 288434583,
 "impliedSharesOutstanding": 288434583,
-"trailingPE": 11.506085,
-"forwardPE": 10.800674,
-"priceToBook": 2.1809468,
-"dividendYield": 2.46,
-"px": 800.2483
+"trailingPE": 11.548813,
+"forwardPE": 10.840782,
+"priceToBook": 2.1890457,
+"dividendYield": 2.49,
+"px": 803.22
 },
 "HD": {
 "shortName": "Home Depot, Inc. (The)",
 "longName": "The Home Depot, Inc.",
 "sector": "Consumer Cyclical",
 "currency": "USD",
-"marketCap": 324371841024,
+"marketCap": 323793059840,
 "sharesOutstanding": 997852247,
 "impliedSharesOutstanding": 997852247,
-"trailingPE": 22.81193,
-"forwardPE": 20.725702,
-"priceToBook": 17.89048,
-"dividendYield": 2.82,
-"px": 325.07
+"trailingPE": 22.771227,
+"forwardPE": 20.688723,
+"priceToBook": 17.858557,
+"dividendYield": 2.87,
+"px": 324.49
 },
 "HEI.DE": {
 "shortName": "Heidelberg Materials AG       I",
@@ -1127,7 +1127,7 @@
 "marketCap": 30132445184,
 "sharesOutstanding": 175801909,
 "impliedSharesOutstanding": 175801909,
-"trailingPE": 14.969432,
+"trailingPE": 14.956369,
 "forwardPE": 11.795317,
 "priceToBook": 1.6170726,
 "dividendYield": 2.1,
@@ -1144,7 +1144,7 @@
 "trailingPE": 18.405117,
 "forwardPE": 14.488837,
 "priceToBook": 1.668374,
-"dividendYield": 2.38,
+"dividendYield": 2.41,
 "px": 86.32
 },
 "HNR1.DE": {
@@ -1158,7 +1158,7 @@
 "trailingPE": 13.061224,
 "forwardPE": 12.309364,
 "priceToBook": 2.6542659,
-"dividendYield": 4.14,
+"dividendYield": 4.16,
 "px": 300.8
 },
 "HOLN.SW": {
@@ -1172,7 +1172,7 @@
 "trailingPE": 104.4,
 "forwardPE": 16.837313,
 "priceToBook": 2.5615141,
-"dividendYield": 2.32,
+"dividendYield": 2.33,
 "px": 73.08
 },
 "HON": {
@@ -1180,42 +1180,42 @@
 "longName": "Honeywell International Inc.",
 "sector": "Industrials",
 "currency": "USD",
-"marketCap": 73944539136,
+"marketCap": 74011181056,
 "sharesOutstanding": 317358518,
 "impliedSharesOutstanding": 317358518,
-"trailingPE": 11.551809,
-"forwardPE": 23.596107,
-"priceToBook": 3.2986012,
-"dividendYield": 1.19,
-"px": 233.0
+"trailingPE": 11.562222,
+"forwardPE": 23.617376,
+"priceToBook": 3.3015742,
+"dividendYield": 1.2,
+"px": 233.21
 },
 "IBE.MC": {
 "shortName": "ACCIONES IBERDROLA",
 "longName": "Iberdrola, S.A.",
 "sector": "Utilities",
 "currency": "EUR",
-"marketCap": 158120591360,
+"marketCap": 157390389248,
 "sharesOutstanding": 6638144188,
 "impliedSharesOutstanding": 6638144188,
-"trailingPE": 32.18919,
-"forwardPE": 21.238087,
-"priceToBook": 3.0787127,
+"trailingPE": 32.04054,
+"forwardPE": 21.140009,
+"priceToBook": 3.064495,
 "dividendYield": 2.85,
-"px": 23.82
+"px": 23.71
 },
 "IBM": {
 "shortName": "International Business Machines",
 "longName": "International Business Machines Corporation",
 "sector": "Technology",
 "currency": "USD",
-"marketCap": 267847237632,
+"marketCap": 269917061120,
 "sharesOutstanding": 945120805,
 "impliedSharesOutstanding": 945120805,
-"trailingPE": 24.180887,
-"forwardPE": 21.374466,
-"priceToBook": 7.5372343,
-"dividendYield": 2.38,
-"px": 283.4
+"trailingPE": 24.367746,
+"forwardPE": 21.53964,
+"priceToBook": 7.595479,
+"dividendYield": 2.37,
+"px": 285.59
 },
 "IFX.DE": {
 "shortName": "INFINEON TECHNOLOGIES AG      N",
@@ -1225,7 +1225,7 @@
 "marketCap": 64297897984,
 "sharesOutstanding": 1300655393,
 "impliedSharesOutstanding": 1300655393,
-"trailingPE": 43.364037,
+"trailingPE": 42.986958,
 "forwardPE": 12.733202,
 "priceToBook": 3.5775802,
 "dividendYield": 0.71,
@@ -1236,42 +1236,42 @@
 "longName": "ING Groep N.V.",
 "sector": "Financial Services",
 "currency": "EUR",
-"marketCap": 78531125248,
+"marketCap": 78234517504,
 "sharesOutstanding": 2824860687,
 "impliedSharesOutstanding": 2824860687,
-"trailingPE": 11.880342,
-"forwardPE": 9.316978,
-"priceToBook": 1.5817022,
-"dividendYield": 4.1,
-"px": 27.8
+"trailingPE": 11.83547,
+"forwardPE": 9.281789,
+"priceToBook": 1.5757282,
+"dividendYield": 4.09,
+"px": 27.695
 },
 "INTC": {
 "shortName": "Intel Corporation",
 "longName": "Intel Corporation",
 "sector": "Technology",
 "currency": "USD",
-"marketCap": 300217761792,
+"marketCap": 300669534208,
 "sharesOutstanding": 5315000000,
 "impliedSharesOutstanding": 5315000000,
 "trailingPE": null,
-"forwardPE": 31.48533,
-"priceToBook": 2.610092,
+"forwardPE": 31.532711,
+"priceToBook": 2.6140196,
 "dividendYield": 0.0,
-"px": 56.485
+"px": 56.57
 },
 "INTU": {
 "shortName": "Intuit Inc.",
 "longName": "Intuit Inc.",
 "sector": "Technology",
 "currency": "USD",
-"marketCap": 72896700416,
+"marketCap": 72638504960,
 "sharesOutstanding": 263469358,
 "impliedSharesOutstanding": 263469358,
-"trailingPE": 15.747296,
-"forwardPE": 10.682064,
-"priceToBook": 4.0140433,
-"dividendYield": 1.99,
-"px": 276.68
+"trailingPE": 15.691521,
+"forwardPE": 10.644229,
+"priceToBook": 3.999826,
+"dividendYield": 2.0,
+"px": 275.7
 },
 "ISP.MI": {
 "shortName": "INTESA SANPAOLO",
@@ -1284,7 +1284,7 @@
 "trailingPE": 10.278948,
 "forwardPE": 8.969963,
 "priceToBook": 1.4915988,
-"dividendYield": 7.53,
+"dividendYield": 7.51,
 "px": 5.859
 },
 "ISRG": {
@@ -1292,84 +1292,84 @@
 "longName": "Intuitive Surgical, Inc.",
 "sector": "Healthcare",
 "currency": "USD",
-"marketCap": 147822739456,
+"marketCap": 148973600768,
 "sharesOutstanding": 346643718,
 "impliedSharesOutstanding": 346643718,
-"trailingPE": 51.56469,
-"forwardPE": 34.180664,
-"priceToBook": 9.245712,
+"trailingPE": 51.96614,
+"forwardPE": 34.446774,
+"priceToBook": 9.317694,
 "dividendYield": 0.0,
-"px": 426.44
+"px": 429.76
 },
 "ITX.MC": {
 "shortName": null,
 "longName": "Industria de Diseño Textil, S.A.",
 "sector": "Consumer Cyclical",
 "currency": "EUR",
-"marketCap": 185966051328,
+"marketCap": 184595447808,
 "sharesOutstanding": 3115009210,
 "impliedSharesOutstanding": 3115009210,
-"trailingPE": 28.29384,
-"forwardPE": 25.191149,
-"priceToBook": 9.338339,
+"trailingPE": 28.085308,
+"forwardPE": 25.005486,
+"priceToBook": 9.269513,
 "dividendYield": 2.01,
-"px": 59.7
+"px": 59.26
 },
 "JNJ": {
 "shortName": "Johnson & Johnson",
 "longName": "Johnson & Johnson",
 "sector": "Healthcare",
 "currency": "USD",
-"marketCap": 622116667392,
+"marketCap": 620917555200,
 "sharesOutstanding": 2407310266,
 "impliedSharesOutstanding": 2407310266,
-"trailingPE": 39.215187,
-"forwardPE": 22.981396,
-"priceToBook": 7.63,
-"dividendYield": 2.06,
-"px": 258.4281
+"trailingPE": 39.139603,
+"forwardPE": 22.937101,
+"priceToBook": 7.615294,
+"dividendYield": 2.08,
+"px": 257.93
 },
 "JPM": {
 "shortName": "JP Morgan Chase & Co.",
 "longName": "JPMorgan Chase & Co.",
 "sector": "Financial Services",
 "currency": "USD",
-"marketCap": 818851872768,
+"marketCap": 818512003072,
 "sharesOutstanding": 2655609509,
 "impliedSharesOutstanding": 2655609509,
-"trailingPE": 12.93406,
-"forwardPE": 12.044185,
-"priceToBook": 2.3307257,
-"dividendYield": 2.12,
-"px": 308.348
+"trailingPE": 12.928691,
+"forwardPE": 12.039186,
+"priceToBook": 2.3297582,
+"dividendYield": 2.14,
+"px": 308.22
 },
 "KER.PA": {
 "shortName": "KERING",
 "longName": "Kering SA",
 "sector": "Consumer Cyclical",
 "currency": "EUR",
-"marketCap": 18036920320,
+"marketCap": 17801433088,
 "sharesOutstanding": 122650078,
 "impliedSharesOutstanding": 122650078,
 "trailingPE": null,
-"forwardPE": 17.485868,
-"priceToBook": 1.2451526,
-"dividendYield": 2.0,
-"px": 147.06
+"forwardPE": 17.257574,
+"priceToBook": 1.228896,
+"dividendYield": 2.04,
+"px": 145.14
 },
 "KLAC": {
 "shortName": "KLA Corporation",
 "longName": "KLA Corporation",
 "sector": "Technology",
 "currency": "USD",
-"marketCap": 177919524864,
+"marketCap": 178883706880,
 "sharesOutstanding": 1302962435,
 "impliedSharesOutstanding": 1302962435,
-"trailingPE": 34.223057,
-"forwardPE": 19.372477,
-"priceToBook": 27.282717,
-"dividendYield": 0.66,
-"px": 136.55
+"trailingPE": 34.40852,
+"forwardPE": 19.47746,
+"priceToBook": 27.430567,
+"dividendYield": 0.67,
+"px": 137.29
 },
 "KNIN.SW": {
 "shortName": "KUEHNE+NAGEL INT N",
@@ -1390,42 +1390,42 @@
 "longName": "The Coca-Cola Company",
 "sector": "Consumer Defensive",
 "currency": "USD",
-"marketCap": 405711978496,
+"marketCap": 404852015104,
 "sharesOutstanding": 4301902335,
 "impliedSharesOutstanding": 4301902335,
-"trailingPE": 27.65686,
-"forwardPE": 26.689165,
-"priceToBook": 10.856441,
-"dividendYield": 2.24,
-"px": 94.3099
+"trailingPE": 27.59824,
+"forwardPE": 26.632595,
+"priceToBook": 10.833429,
+"dividendYield": 2.25,
+"px": 94.11
 },
 "LIN": {
 "shortName": "Linde plc",
 "longName": "Linde plc",
 "sector": "Basic Materials",
 "currency": "USD",
-"marketCap": 232695791616,
+"marketCap": 232420343808,
 "sharesOutstanding": 459083779,
 "impliedSharesOutstanding": 459083779,
-"trailingPE": 33.76882,
-"forwardPE": 25.920158,
-"priceToBook": 5.902691,
-"dividendYield": 1.25,
-"px": 506.87
+"trailingPE": 33.241627,
+"forwardPE": 25.889475,
+"priceToBook": 5.895704,
+"dividendYield": 1.26,
+"px": 506.27
 },
 "LLY": {
 "shortName": "Eli Lilly and Company",
 "longName": "Eli Lilly and Company",
 "sector": "Healthcare",
 "currency": "USD",
-"marketCap": 1195869732864,
+"marketCap": 1192930312192,
 "sharesOutstanding": 890745031,
 "impliedSharesOutstanding": 890745031,
-"trailingPE": 43.57514,
-"forwardPE": 26.381603,
-"priceToBook": 29.71098,
+"trailingPE": 43.46803,
+"forwardPE": 26.316757,
+"priceToBook": 29.637949,
 "dividendYield": 0.59,
-"px": 1342.55
+"px": 1339.25
 },
 "LNZ.VI": {
 "shortName": "Lenzing AG",
@@ -1452,7 +1452,7 @@
 "trailingPE": 19.683258,
 "forwardPE": 18.022797,
 "priceToBook": 6.9378114,
-"dividendYield": 1.57,
+"dividendYield": 1.56,
 "px": 87.0
 },
 "LONN.SW": {
@@ -1474,28 +1474,28 @@
 "longName": "Lam Research Corporation",
 "sector": "Technology",
 "currency": "USD",
-"marketCap": 219348172800,
+"marketCap": 219654209536,
 "sharesOutstanding": 1249171000,
 "impliedSharesOutstanding": 1249171000,
-"trailingPE": 26.169151,
-"forwardPE": 14.332999,
-"priceToBook": 15.771062,
-"dividendYield": 0.73,
-"px": 175.595
+"trailingPE": 26.205662,
+"forwardPE": 14.352997,
+"priceToBook": 15.793066,
+"dividendYield": 0.75,
+"px": 175.84
 },
 "MA": {
 "shortName": "Mastercard Incorporated",
 "longName": "Mastercard Incorporated",
 "sector": "Financial Services",
 "currency": "USD",
-"marketCap": 589568475136,
+"marketCap": 589368066048,
 "sharesOutstanding": 864657109,
 "impliedSharesOutstanding": 871176114,
-"trailingPE": 35.413395,
-"forwardPE": 29.185707,
-"priceToBook": 87.40153,
+"trailingPE": 35.40136,
+"forwardPE": 29.175789,
+"priceToBook": 87.37182,
 "dividendYield": 0.59,
-"px": 676.75
+"px": 676.52
 },
 "MBG.DE": {
 "shortName": "Mercedes-Benz Group AG        N",
@@ -1508,7 +1508,7 @@
 "trailingPE": 7.0000005,
 "forwardPE": 7.1142654,
 "priceToBook": 0.39586475,
-"dividendYield": 8.88,
+"dividendYield": 8.81,
 "px": 39.9
 },
 "MC.PA": {
@@ -1516,70 +1516,70 @@
 "longName": "LVMH Moët Hennessy - Louis Vuitton, Société Européenne",
 "sector": "Consumer Cyclical",
 "currency": "EUR",
-"marketCap": 181901131776,
+"marketCap": 179668779008,
 "sharesOutstanding": 490630174,
 "impliedSharesOutstanding": 490630174,
-"trailingPE": 16.867607,
-"forwardPE": 15.901563,
-"priceToBook": 2.6847267,
-"dividendYield": 3.46,
-"px": 370.75
+"trailingPE": 16.6606,
+"forwardPE": 15.706412,
+"priceToBook": 2.6517787,
+"dividendYield": 3.51,
+"px": 366.2
 },
 "MCD": {
 "shortName": "McDonald's Corporation",
 "longName": "McDonald's Corporation",
 "sector": "Consumer Cyclical",
 "currency": "USD",
-"marketCap": 203982389248,
+"marketCap": 203774181376,
 "sharesOutstanding": 705784744,
 "impliedSharesOutstanding": 705784744,
-"trailingPE": 22.86511,
-"forwardPE": 21.21398,
-"priceToBook": -594.6811,
-"dividendYield": 2.66,
-"px": 289.015
+"trailingPE": 22.841772,
+"forwardPE": 21.192326,
+"priceToBook": -594.0741,
+"dividendYield": 2.67,
+"px": 288.72
 },
 "MDLZ": {
 "shortName": "Mondelez International, Inc.",
 "longName": "Mondelez International, Inc.",
 "sector": "Consumer Defensive",
 "currency": "USD",
-"marketCap": 80323772416,
+"marketCap": 79963004928,
 "sharesOutstanding": 1265838379,
 "impliedSharesOutstanding": 1265838379,
-"trailingPE": 20.017351,
-"forwardPE": 18.886429,
-"priceToBook": 3.0291677,
-"dividendYield": 3.23,
-"px": 63.455
+"trailingPE": 19.927444,
+"forwardPE": 18.801603,
+"priceToBook": 3.0155623,
+"dividendYield": 3.29,
+"px": 63.17
 },
 "MELI": {
 "shortName": "MercadoLibre, Inc.",
 "longName": "MercadoLibre, Inc.",
 "sector": "Consumer Cyclical",
 "currency": "USD",
-"marketCap": 74172465152,
+"marketCap": 74271825920,
 "sharesOutstanding": 50696802,
 "impliedSharesOutstanding": 50696802,
-"trailingPE": 38.603165,
-"forwardPE": 27.798948,
-"priceToBook": 9.045417,
+"trailingPE": 38.65488,
+"forwardPE": 27.83619,
+"priceToBook": 9.057534,
 "dividendYield": 0.0,
-"px": 1463.06
+"px": 1465.02
 },
 "META": {
 "shortName": "Meta Platforms, Inc.",
 "longName": "Meta Platforms, Inc.",
 "sector": "Communication Services",
 "currency": "USD",
-"marketCap": 1790378508288,
+"marketCap": 1802635706368,
 "sharesOutstanding": 2214472367,
 "impliedSharesOutstanding": 2556241253,
-"trailingPE": 23.896112,
-"forwardPE": 19.697609,
-"priceToBook": 6.5723443,
-"dividendYield": 0.29,
-"px": 700.395
+"trailingPE": 24.059708,
+"forwardPE": 19.832462,
+"priceToBook": 6.617339,
+"dividendYield": 0.3,
+"px": 705.19
 },
 "MMK.VI": {
 "shortName": "Mayr-Melnhof Karton AG",
@@ -1592,7 +1592,7 @@
 "trailingPE": null,
 "forwardPE": 11.677115,
 "priceToBook": 0.6932877,
-"dividendYield": 2.66,
+"dividendYield": 2.68,
 "px": 74.5
 },
 "MMM": {
@@ -1600,28 +1600,28 @@
 "longName": "3M Company",
 "sector": "Industrials",
 "currency": "USD",
-"marketCap": 97530118144,
+"marketCap": 97372520448,
 "sharesOutstanding": 516729574,
 "impliedSharesOutstanding": 516729574,
-"trailingPE": 28.170897,
-"forwardPE": 19.047949,
-"priceToBook": 23.631525,
-"dividendYield": 1.64,
-"px": 188.745
+"trailingPE": 28.125374,
+"forwardPE": 19.01717,
+"priceToBook": 23.59334,
+"dividendYield": 1.66,
+"px": 188.44
 },
 "MRK": {
 "shortName": "Merck & Company, Inc.",
 "longName": "Merck & Co., Inc.",
 "sector": "Healthcare",
 "currency": "USD",
-"marketCap": 339164561408,
+"marketCap": 338231689216,
 "sharesOutstanding": 2465245688,
 "impliedSharesOutstanding": 2465245688,
-"trailingPE": 137.5784,
-"forwardPE": 15.34622,
-"priceToBook": 7.5596685,
-"dividendYield": 2.55,
-"px": 137.5784
+"trailingPE": 137.2,
+"forwardPE": 15.304011,
+"priceToBook": 7.538876,
+"dividendYield": 2.57,
+"px": 137.2
 },
 "MRK.DE": {
 "shortName": "MERCK KGAA                    I",
@@ -1634,7 +1634,7 @@
 "trailingPE": 35.05656,
 "forwardPE": 17.020365,
 "priceToBook": 2.1395137,
-"dividendYield": 1.41,
+"dividendYield": 1.42,
 "px": 154.95
 },
 "MSFT": {
@@ -1642,14 +1642,14 @@
 "longName": "Microsoft Corporation",
 "sector": "Technology",
 "currency": "USD",
-"marketCap": 3410628182016,
+"marketCap": 3432164360192,
 "sharesOutstanding": 7426194552,
 "impliedSharesOutstanding": 7426194552,
-"trailingPE": 23.970251,
-"forwardPE": 18.956314,
-"priceToBook": 7.249609,
+"trailingPE": 24.121609,
+"forwardPE": 19.076014,
+"priceToBook": 7.295386,
 "dividendYield": 0.85,
-"px": 459.27
+"px": 462.17
 },
 "MTX.DE": {
 "shortName": "MTU Aero Engines AG           N",
@@ -1670,14 +1670,14 @@
 "longName": "Micron Technology, Inc.",
 "sector": "Technology",
 "currency": "USD",
-"marketCap": 788626276352,
+"marketCap": 789446000640,
 "sharesOutstanding": 1130655076,
 "impliedSharesOutstanding": 1130655076,
-"trailingPE": 6.291674,
-"forwardPE": 3.3601847,
-"priceToBook": 4.297884,
-"dividendYield": 0.08,
-"px": 697.495
+"trailingPE": 6.2982135,
+"forwardPE": 3.3636773,
+"priceToBook": 4.3023515,
+"dividendYield": 0.09,
+"px": 698.22
 },
 "MUV2.DE": {
 "shortName": "MUENCHENER RUECKVERS.-GES. AG N",
@@ -1690,7 +1690,7 @@
 "trailingPE": 11.043622,
 "forwardPE": 11.571641,
 "priceToBook": 2.2620852,
-"dividendYield": 4.0,
+"dividendYield": 4.01,
 "px": 600.0
 },
 "NDA-FI.HE": {
@@ -1718,7 +1718,7 @@
 "trailingPE": 30.089964,
 "forwardPE": 18.199057,
 "priceToBook": 7.6549296,
-"dividendYield": 3.58,
+"dividendYield": 3.56,
 "px": 86.96
 },
 "NFLX": {
@@ -1726,28 +1726,28 @@
 "longName": "Netflix, Inc.",
 "sector": "Communication Services",
 "currency": "USD",
-"marketCap": 256460603392,
+"marketCap": 255741984768,
 "sharesOutstanding": 4106325903,
 "impliedSharesOutstanding": 4106325903,
-"trailingPE": 18.05058,
-"forwardPE": 16.617445,
-"priceToBook": 8.757011,
+"trailingPE": 18.0,
+"forwardPE": 16.57088,
+"priceToBook": 8.732473,
 "dividendYield": 0.0,
-"px": 62.455
+"px": 62.28
 },
 "NKE": {
 "shortName": "Nike, Inc.",
 "longName": "NIKE, Inc.",
 "sector": "Consumer Cyclical",
 "currency": "USD",
-"marketCap": 48554897408,
-"sharesOutstanding": 1203921077,
-"impliedSharesOutstanding": 1485308829,
-"trailingPE": 18.365227,
-"forwardPE": 25.501884,
-"priceToBook": 3.1243525,
-"dividendYield": 4.91,
-"px": 32.6901
+"marketCap": 48311676928,
+"sharesOutstanding": 1206998658,
+"impliedSharesOutstanding": 1487886410,
+"trailingPE": 18.241573,
+"forwardPE": 25.330183,
+"priceToBook": 3.1033165,
+"dividendYield": 5.05,
+"px": 32.47
 },
 "NOKIA.HE": {
 "shortName": "Nokia Corporation",
@@ -1760,7 +1760,7 @@
 "trailingPE": 56.214283,
 "forwardPE": 18.556068,
 "priceToBook": 2.096989,
-"dividendYield": 1.8,
+"dividendYield": 1.78,
 "px": 7.87
 },
 "NOVN.SW": {
@@ -1782,28 +1782,28 @@
 "longName": "ServiceNow, Inc.",
 "sector": "Technology",
 "currency": "USD",
-"marketCap": 84154310656,
+"marketCap": 84092035072,
 "sharesOutstanding": 1037917000,
 "impliedSharesOutstanding": 1037917000,
-"trailingPE": 58.330936,
-"forwardPE": 16.942387,
-"priceToBook": 6.425741,
+"trailingPE": 58.28777,
+"forwardPE": 16.92985,
+"priceToBook": 6.4209857,
 "dividendYield": 0.0,
-"px": 81.08
+"px": 81.02
 },
 "NVDA": {
 "shortName": "NVIDIA Corporation",
 "longName": "NVIDIA Corporation",
 "sector": "Technology",
 "currency": "USD",
-"marketCap": 3263760171008,
+"marketCap": 3280079945728,
 "sharesOutstanding": 24000000000,
 "impliedSharesOutstanding": 24000000000,
-"trailingPE": 14.606874,
-"forwardPE": 8.172167,
-"priceToBook": 12.271252,
-"dividendYield": 0.71,
-"px": 135.99
+"trailingPE": 14.6799135,
+"forwardPE": 8.21303,
+"priceToBook": 12.332611,
+"dividendYield": 0.73,
+"px": 136.67
 },
 "OMV.VI": {
 "shortName": "OMV AG",
@@ -1816,7 +1816,7 @@
 "trailingPE": 11.244131,
 "forwardPE": 7.856159,
 "priceToBook": 1.4481215,
-"dividendYield": 4.43,
+"dividendYield": 4.38,
 "px": 71.85
 },
 "OR.PA": {
@@ -1824,28 +1824,28 @@
 "longName": "L'Oréal S.A.",
 "sector": "Consumer Defensive",
 "currency": "EUR",
-"marketCap": 241858347008,
+"marketCap": 240871702528,
 "sharesOutstanding": 533314966,
 "impliedSharesOutstanding": 533314966,
-"trailingPE": 38.497456,
-"forwardPE": 29.49845,
-"priceToBook": 7.134654,
+"trailingPE": 38.34041,
+"forwardPE": 29.378113,
+"priceToBook": 7.105549,
 "dividendYield": 1.59,
-"px": 453.5
+"px": 451.65
 },
 "ORCL": {
 "shortName": "Oracle Corporation",
 "longName": "Oracle Corporation",
 "sector": "Technology",
 "currency": "USD",
-"marketCap": 353360478208,
+"marketCap": 356076093440,
 "sharesOutstanding": 3139447000,
 "impliedSharesOutstanding": 3139447000,
-"trailingPE": 19.207338,
-"forwardPE": 10.356152,
-"priceToBook": 4.6317024,
-"dividendYield": 1.74,
-"px": 112.555
+"trailingPE": 19.354948,
+"forwardPE": 10.4357395,
+"priceToBook": 4.6672974,
+"dividendYield": 1.76,
+"px": 113.42
 },
 "P911.DE": {
 "shortName": "Dr. Ing. h.c. F. Porsche AG   I",
@@ -1872,7 +1872,7 @@
 "trailingPE": 11.10672,
 "forwardPE": 13.173687,
 "priceToBook": 1.3572257,
-"dividendYield": 3.21,
+"dividendYield": 3.2,
 "px": 28.1
 },
 "PANW": {
@@ -1880,42 +1880,42 @@
 "longName": "Palo Alto Networks, Inc.",
 "sector": "Technology",
 "currency": "USD",
-"marketCap": 428258230272,
+"marketCap": 429317292032,
 "sharesOutstanding": 821000000,
 "impliedSharesOutstanding": 821000000,
-"trailingPE": 915.1404,
-"forwardPE": 105.84552,
-"priceToBook": 14.903714,
+"trailingPE": 917.4035,
+"forwardPE": 106.10728,
+"priceToBook": 14.940571,
 "dividendYield": 0.0,
-"px": 521.63
+"px": 522.92
 },
 "PEP": {
 "shortName": "Pepsico, Inc.",
 "longName": "PepsiCo, Inc.",
 "sector": "Consumer Defensive",
 "currency": "USD",
-"marketCap": 190538465280,
+"marketCap": 189121216512,
 "sharesOutstanding": 1362741092,
 "impliedSharesOutstanding": 1362741092,
-"trailingPE": 17.587423,
-"forwardPE": 16.34731,
-"priceToBook": 8.555345,
-"dividendYield": 4.17,
-"px": 139.82
+"trailingPE": 17.456604,
+"forwardPE": 16.225714,
+"priceToBook": 8.491709,
+"dividendYield": 4.27,
+"px": 138.78
 },
 "PG": {
 "shortName": "Procter & Gamble Company (The)",
 "longName": "The Procter & Gamble Company",
 "sector": "Consumer Defensive",
 "currency": "USD",
-"marketCap": 403711426560,
+"marketCap": 402946588672,
 "sharesOutstanding": 2317783143,
 "impliedSharesOutstanding": 2317783143,
-"trailingPE": 26.231928,
-"forwardPE": 23.413586,
-"priceToBook": 7.4280353,
-"dividendYield": 2.48,
-"px": 174.18
+"trailingPE": 26.18223,
+"forwardPE": 23.369228,
+"priceToBook": 7.413963,
+"dividendYield": 2.5,
+"px": 173.85
 },
 "PGHN.SW": {
 "shortName": "PARTNERS GROUP N",
@@ -1928,7 +1928,7 @@
 "trailingPE": 12.938865,
 "forwardPE": 13.7141695,
 "priceToBook": 10.425756,
-"dividendYield": 7.68,
+"dividendYield": 7.76,
 "px": 592.6
 },
 "PLTR": {
@@ -1936,28 +1936,28 @@
 "longName": "Palantir Technologies Inc.",
 "sector": "Technology",
 "currency": "USD",
-"marketCap": 505609224192,
+"marketCap": 513030225920,
 "sharesOutstanding": 2306705341,
 "impliedSharesOutstanding": 2409497474,
-"trailingPE": 147.77472,
-"forwardPE": 81.73254,
-"priceToBook": 45.020405,
+"trailingPE": 146.84137,
+"forwardPE": 82.93215,
+"priceToBook": 45.681187,
 "dividendYield": 0.0,
-"px": 209.8401
+"px": 212.92
 },
 "PM": {
 "shortName": "Philip Morris International Inc",
 "longName": "Philip Morris International Inc.",
 "sector": "Consumer Defensive",
 "currency": "USD",
-"marketCap": 288055132160,
+"marketCap": 287540772864,
 "sharesOutstanding": 1558655629,
 "impliedSharesOutstanding": 1558655629,
-"trailingPE": 26.979563,
-"forwardPE": 20.52425,
-"priceToBook": -36.294186,
-"dividendYield": 3.45,
-"px": 184.81
+"trailingPE": 26.931387,
+"forwardPE": 20.487602,
+"priceToBook": -36.229378,
+"dividendYield": 3.47,
+"px": 184.48
 },
 "POS.VI": {
 "shortName": "PORR AG",
@@ -1970,7 +1970,7 @@
 "trailingPE": 10.948276,
 "forwardPE": 10.476617,
 "priceToBook": 1.8598067,
-"dividendYield": 2.74,
+"dividendYield": 2.76,
 "px": 38.1
 },
 "POST.VI": {
@@ -1984,7 +1984,7 @@
 "trailingPE": 19.046244,
 "forwardPE": 16.628817,
 "priceToBook": 3.7341342,
-"dividendYield": 5.56,
+"dividendYield": 5.55,
 "px": 32.95
 },
 "PRX.AS": {
@@ -1992,28 +1992,28 @@
 "longName": "Prosus N.V.",
 "sector": "Consumer Cyclical",
 "currency": "EUR",
-"marketCap": 70839492608,
+"marketCap": 70745841664,
 "sharesOutstanding": 2079773834,
 "impliedSharesOutstanding": 2081066051,
-"trailingPE": 8.531328,
-"forwardPE": 8.342995,
-"priceToBook": 1.3890744,
+"trailingPE": 8.52005,
+"forwardPE": 8.3319645,
+"priceToBook": 1.387238,
 "dividendYield": 0.82,
-"px": 34.04
+"px": 33.995
 },
 "QCOM": {
 "shortName": "QUALCOMM Incorporated",
 "longName": "QUALCOMM Incorporated",
 "sector": "Technology",
 "currency": "USD",
-"marketCap": 171317706752,
+"marketCap": 171606605824,
 "sharesOutstanding": 1070000000,
 "impliedSharesOutstanding": 1070000000,
-"trailingPE": 12.607087,
-"forwardPE": 13.185342,
-"priceToBook": 5.645827,
-"dividendYield": 2.26,
-"px": 160.11
+"trailingPE": 12.628347,
+"forwardPE": 13.207577,
+"priceToBook": 5.655348,
+"dividendYield": 2.29,
+"px": 160.38
 },
 "QIA.DE": {
 "shortName": "Qiagen N.V.                   A",
@@ -2040,7 +2040,7 @@
 "trailingPE": 40.92105,
 "forwardPE": 35.006123,
 "priceToBook": 17.435863,
-"dividendYield": 0.94,
+"dividendYield": 0.93,
 "px": 388.75
 },
 "RBI.VI": {
@@ -2054,7 +2054,7 @@
 "trailingPE": 10.427136,
 "forwardPE": 9.3608885,
 "priceToBook": 1.0043238,
-"dividendYield": 2.55,
+"dividendYield": 2.57,
 "px": 62.25
 },
 "RHM.DE": {
@@ -2065,10 +2065,10 @@
 "marketCap": 40274538496,
 "sharesOutstanding": 46668063,
 "impliedSharesOutstanding": 46668063,
-"trailingPE": 30.36594,
+"trailingPE": 30.323261,
 "forwardPE": 18.663225,
 "priceToBook": 7.539818,
-"dividendYield": 1.35,
+"dividendYield": 1.33,
 "px": 863.0
 },
 "RI.PA": {
@@ -2076,28 +2076,28 @@
 "longName": "Pernod Ricard SA",
 "sector": "Consumer Defensive",
 "currency": "EUR",
-"marketCap": 17305903104,
+"marketCap": 17187686400,
 "sharesOutstanding": 256992929,
 "impliedSharesOutstanding": 256992929,
-"trailingPE": 14.1174,
-"forwardPE": 11.468334,
-"priceToBook": 1.0934303,
-"dividendYield": 7.01,
-"px": 67.34
+"trailingPE": 14.020964,
+"forwardPE": 11.389995,
+"priceToBook": 1.0859611,
+"dividendYield": 6.98,
+"px": 66.88
 },
 "RMS.PA": {
 "shortName": "HERMES INTL",
 "longName": "Hermès International Société en commandite par actions",
 "sector": "Consumer Cyclical",
 "currency": "EUR",
-"marketCap": 125278289920,
+"marketCap": 124391276544,
 "sharesOutstanding": 104355094,
 "impliedSharesOutstanding": 104355094,
-"trailingPE": 27.918604,
-"forwardPE": 25.050398,
-"priceToBook": 6.610028,
-"dividendYield": 1.49,
-"px": 1200.5
+"trailingPE": 27.72093,
+"forwardPE": 24.873032,
+"priceToBook": 6.563226,
+"dividendYield": 1.5,
+"px": 1192.0
 },
 "RO.SW": {
 "shortName": "ROCHE I",
@@ -2132,42 +2132,42 @@
 "longName": "Safran SA",
 "sector": "Industrials",
 "currency": "EUR",
-"marketCap": 136630460416,
+"marketCap": 135143096320,
 "sharesOutstanding": 413155288,
 "impliedSharesOutstanding": 413155288,
-"trailingPE": 35.520947,
-"forwardPE": 26.377018,
-"priceToBook": 9.447222,
+"trailingPE": 35.134262,
+"forwardPE": 26.089878,
+"priceToBook": 9.344379,
 "dividendYield": 1.01,
-"px": 330.7
+"px": 327.1
 },
 "SAN.MC": {
 "shortName": "BANCO SANTANDER S.A.",
 "longName": "Banco Santander, S.A.",
 "sector": "Financial Services",
 "currency": "EUR",
-"marketCap": 155554791424,
+"marketCap": 155237842944,
 "sharesOutstanding": 14405887701,
 "impliedSharesOutstanding": 14405887701,
-"trailingPE": 11.997779,
-"forwardPE": 8.700627,
-"priceToBook": 1.372569,
-"dividendYield": 2.36,
-"px": 10.798
+"trailingPE": 11.973333,
+"forwardPE": 8.6829,
+"priceToBook": 1.3697724,
+"dividendYield": 2.35,
+"px": 10.776
 },
 "SAN.PA": {
 "shortName": "SANOFI",
 "longName": "Sanofi",
 "sector": "Healthcare",
 "currency": "EUR",
-"marketCap": 120751341568,
+"marketCap": 120631263232,
 "sharesOutstanding": 1200788981,
 "impliedSharesOutstanding": 1200788981,
-"trailingPE": 29.232557,
-"forwardPE": 10.690093,
-"priceToBook": 1.6557719,
-"dividendYield": 4.09,
-"px": 100.56
+"trailingPE": 29.203487,
+"forwardPE": 10.679462,
+"priceToBook": 1.6541253,
+"dividendYield": 4.1,
+"px": 100.46
 },
 "SAP.DE": {
 "shortName": "SAP SE                        I",
@@ -2180,7 +2180,7 @@
 "trailingPE": 28.29233,
 "forwardPE": 23.106398,
 "priceToBook": 4.8930044,
-"dividendYield": 1.3,
+"dividendYield": 1.29,
 "px": 195.5
 },
 "SBO.VI": {
@@ -2194,7 +2194,7 @@
 "trailingPE": 145.0,
 "forwardPE": 10.774078,
 "priceToBook": 1.1692262,
-"dividendYield": 2.42,
+"dividendYield": 2.35,
 "px": 31.9
 },
 "SBUX": {
@@ -2202,14 +2202,14 @@
 "longName": "Starbucks Corporation",
 "sector": "Consumer Cyclical",
 "currency": "USD",
-"marketCap": 122446741504,
+"marketCap": 122412539904,
 "sharesOutstanding": 1140100000,
 "impliedSharesOutstanding": 1140100000,
-"trailingPE": 48.597286,
-"forwardPE": 28.816744,
-"priceToBook": -15.965511,
-"dividendYield": 2.34,
-"px": 107.4
+"trailingPE": 48.58371,
+"forwardPE": 28.808695,
+"priceToBook": -15.961052,
+"dividendYield": 2.35,
+"px": 107.37
 },
 "SCMN.SW": {
 "shortName": "SWISSCOM N",
@@ -2222,7 +2222,7 @@
 "trailingPE": 29.163332,
 "forwardPE": 23.941418,
 "priceToBook": 3.1252816,
-"dividendYield": 3.56,
+"dividendYield": 3.57,
 "px": 728.5
 },
 "SGO.PA": {
@@ -2230,14 +2230,14 @@
 "longName": "Compagnie de Saint-Gobain S.A.",
 "sector": "Industrials",
 "currency": "EUR",
-"marketCap": 35621945344,
+"marketCap": 35115843584,
 "sharesOutstanding": 486638620,
 "impliedSharesOutstanding": 486638620,
-"trailingPE": 13.580705,
-"forwardPE": 11.317447,
-"priceToBook": 1.4102958,
+"trailingPE": 13.387756,
+"forwardPE": 11.156653,
+"priceToBook": 1.390259,
 "dividendYield": 3.14,
-"px": 73.2
+"px": 72.16
 },
 "SHL.DE": {
 "shortName": "Siemens Healthineers AG       N",
@@ -2250,7 +2250,7 @@
 "trailingPE": 23.507614,
 "forwardPE": 17.730728,
 "priceToBook": 2.6054912,
-"dividendYield": 2.16,
+"dividendYield": 2.17,
 "px": 46.31
 },
 "SHW": {
@@ -2258,14 +2258,14 @@
 "longName": "The Sherwin-Williams Company",
 "sector": "Basic Materials",
 "currency": "USD",
-"marketCap": 81656766464,
+"marketCap": 81465909248,
 "sharesOutstanding": 241588072,
 "impliedSharesOutstanding": 241588072,
-"trailingPE": 31.094757,
-"forwardPE": 25.736029,
-"priceToBook": 20.413094,
-"dividendYield": 0.93,
-"px": 338.0
+"trailingPE": 31.02208,
+"forwardPE": 25.675875,
+"priceToBook": 20.365381,
+"dividendYield": 0.95,
+"px": 337.21
 },
 "SIE.DE": {
 "shortName": "SIEMENS AG                    N",
@@ -2275,7 +2275,7 @@
 "marketCap": 203777867776,
 "sharesOutstanding": 764214809,
 "impliedSharesOutstanding": 764214809,
-"trailingPE": 24.850885,
+"trailingPE": 24.644178,
 "forwardPE": 20.234467,
 "priceToBook": 2.9624813,
 "dividendYield": 2.08,
@@ -2292,7 +2292,7 @@
 "trailingPE": 30.146606,
 "forwardPE": 23.535664,
 "priceToBook": 4.599393,
-"dividendYield": 1.9,
+"dividendYield": 1.89,
 "px": 195.35
 },
 "SLHN.SW": {
@@ -2306,7 +2306,7 @@
 "trailingPE": 21.646343,
 "forwardPE": 19.40497,
 "priceToBook": 4.399398,
-"dividendYield": 3.65,
+"dividendYield": 3.67,
 "px": 994.0
 },
 "SOON.SW": {
@@ -2334,7 +2334,7 @@
 "trailingPE": 11.696086,
 "forwardPE": 12.037566,
 "priceToBook": 2.218822,
-"dividendYield": 4.08,
+"dividendYield": 4.1,
 "px": 152.4
 },
 "SRT3.DE": {
@@ -2384,14 +2384,14 @@
 "longName": "Schneider Electric S.E.",
 "sector": "Industrials",
 "currency": "EUR",
-"marketCap": 139572641792,
+"marketCap": 139278876672,
 "sharesOutstanding": 587550601,
 "impliedSharesOutstanding": 587550601,
-"trailingPE": 28.551683,
-"forwardPE": 18.848148,
-"priceToBook": 5.460543,
+"trailingPE": 28.491589,
+"forwardPE": 18.808477,
+"priceToBook": 5.44905,
 "dividendYield": 1.77,
-"px": 237.55
+"px": 237.05
 },
 "SY1.DE": {
 "shortName": "Symrise AG                    I",
@@ -2415,10 +2415,10 @@
 "marketCap": null,
 "sharesOutstanding": null,
 "impliedSharesOutstanding": null,
-"trailingPE": 9.319588,
+"trailingPE": 9.131313,
 "forwardPE": 8.315166,
 "priceToBook": 1.0756782,
-"dividendYield": 4.66,
+"dividendYield": 4.65,
 "px": 9.04
 },
 "TMO": {
@@ -2426,84 +2426,84 @@
 "longName": "Thermo Fisher Scientific Inc.",
 "sector": "Healthcare",
 "currency": "USD",
-"marketCap": 268196052992,
+"marketCap": 268546195456,
 "sharesOutstanding": 370515868,
 "impliedSharesOutstanding": 370515868,
-"trailingPE": 38.17748,
-"forwardPE": 26.050259,
-"priceToBook": 4.897562,
+"trailingPE": 38.22732,
+"forwardPE": 26.084267,
+"priceToBook": 4.903956,
 "dividendYield": 0.26,
-"px": 723.845
+"px": 724.79
 },
 "TMUS": {
 "shortName": "T-Mobile US, Inc.",
 "longName": "T-Mobile US, Inc.",
 "sector": "Communication Services",
 "currency": "USD",
-"marketCap": 178643025920,
+"marketCap": 178042535936,
 "sharesOutstanding": 1059272571,
 "impliedSharesOutstanding": 1059272571,
-"trailingPE": 16.26296,
-"forwardPE": 11.846251,
-"priceToBook": 3.1833382,
-"dividendYield": 2.73,
-"px": 168.6469
+"trailingPE": 16.208294,
+"forwardPE": 11.80643,
+"priceToBook": 3.1726377,
+"dividendYield": 2.78,
+"px": 168.08
 },
 "TRV": {
 "shortName": "The Travelers Companies, Inc.",
 "longName": "The Travelers Companies, Inc.",
 "sector": "Financial Services",
 "currency": "USD",
-"marketCap": 79029362688,
+"marketCap": 78994522112,
 "sharesOutstanding": 204946347,
 "impliedSharesOutstanding": 204946347,
-"trailingPE": 10.201323,
-"forwardPE": 12.367321,
-"priceToBook": 2.725005,
-"dividendYield": 1.29,
-"px": 385.61
+"trailingPE": 10.196826,
+"forwardPE": 12.36187,
+"priceToBook": 2.7238038,
+"dividendYield": 1.3,
+"px": 385.44
 },
 "TSLA": {
 "shortName": "Tesla, Inc.",
 "longName": "Tesla, Inc.",
 "sector": "Consumer Cyclical",
 "currency": "USD",
-"marketCap": 1517859110912,
+"marketCap": 1531851833344,
 "sharesOutstanding": 3952757946,
 "impliedSharesOutstanding": 3952757946,
-"trailingPE": 421.978,
-"forwardPE": 177.75226,
-"priceToBook": 17.000177,
+"trailingPE": 425.86813,
+"forwardPE": 179.39091,
+"priceToBook": 17.156898,
 "dividendYield": 0.0,
-"px": 384.0
+"px": 387.54
 },
 "TTE.PA": {
 "shortName": "TOTALENERGIES",
 "longName": "TotalEnergies SE",
 "sector": "Energy",
 "currency": "EUR",
-"marketCap": 175728230400,
+"marketCap": 175379775488,
 "sharesOutstanding": 2177819105,
 "impliedSharesOutstanding": 2177819105,
-"trailingPE": 9.25344,
-"forwardPE": 7.7215242,
-"priceToBook": 1.507421,
-"dividendYield": 4.52,
-"px": 80.69
+"trailingPE": 9.235091,
+"forwardPE": 7.706213,
+"priceToBook": 1.5044318,
+"dividendYield": 4.46,
+"px": 80.53
 },
 "TXN": {
 "shortName": "Texas Instruments Incorporated",
 "longName": "Texas Instruments Incorporated",
 "sector": "Technology",
 "currency": "USD",
-"marketCap": 260707811328,
+"marketCap": 262325174272,
 "sharesOutstanding": 913770316,
 "impliedSharesOutstanding": 913770316,
-"trailingPE": 37.005188,
-"forwardPE": 24.234716,
-"priceToBook": 13.592663,
-"dividendYield": 2.08,
-"px": 285.31
+"trailingPE": 37.234756,
+"forwardPE": 24.495653,
+"priceToBook": 13.676989,
+"dividendYield": 2.12,
+"px": 287.08
 },
 "UBSG.SW": {
 "shortName": "UBS GROUP N",
@@ -2516,7 +2516,7 @@
 "trailingPE": 15.883817,
 "forwardPE": 10.3784275,
 "priceToBook": 1.5880643,
-"dividendYield": 2.25,
+"dividendYield": 2.26,
 "px": 38.28
 },
 "UCG.MI": {
@@ -2530,7 +2530,7 @@
 "trailingPE": 11.0904255,
 "forwardPE": 9.341607,
 "priceToBook": 1.6813499,
-"dividendYield": 7.24,
+"dividendYield": 7.2,
 "px": 83.4
 },
 "UNH": {
@@ -2538,14 +2538,14 @@
 "longName": "UnitedHealth Group Incorporated",
 "sector": "Healthcare",
 "currency": "USD",
-"marketCap": 313758875648,
+"marketCap": 313159909376,
 "sharesOutstanding": 896022611,
 "impliedSharesOutstanding": 896022611,
-"trailingPE": 19.986786,
-"forwardPE": 14.81619,
-"priceToBook": 3.1984115,
-"dividendYield": 2.62,
-"px": 350.1685
+"trailingPE": 19.94863,
+"forwardPE": 14.787905,
+"priceToBook": 3.1923056,
+"dividendYield": 2.66,
+"px": 349.5
 },
 "UQA.VI": {
 "shortName": "UNIQA Insurance Group AG",
@@ -2558,7 +2558,7 @@
 "trailingPE": 15.342465,
 "forwardPE": 13.625469,
 "priceToBook": 2.099344,
-"dividendYield": 3.22,
+"dividendYield": 3.21,
 "px": 22.4
 },
 "V": {
@@ -2566,14 +2566,14 @@
 "longName": "Visa Inc.",
 "sector": "Financial Services",
 "currency": "USD",
-"marketCap": 826574307328,
+"marketCap": 826089537536,
 "sharesOutstanding": 1722972355,
 "impliedSharesOutstanding": 1864299192,
-"trailingPE": 35.61205,
-"forwardPE": 25.851498,
-"priceToBook": 23.131945,
+"trailingPE": 35.591164,
+"forwardPE": 25.836338,
+"priceToBook": 23.11838,
 "dividendYield": 0.7,
-"px": 443.37
+"px": 443.11
 },
 "VER.VI": {
 "shortName": "VERBUND AG Kat. A",
@@ -2586,7 +2586,7 @@
 "trailingPE": 24.33213,
 "forwardPE": 15.067109,
 "priceToBook": 2.4308436,
-"dividendYield": 2.95,
+"dividendYield": 2.97,
 "px": 67.4
 },
 "VIG.VI": {
@@ -2614,7 +2614,7 @@
 "trailingPE": 9.747282,
 "forwardPE": 10.544851,
 "priceToBook": 0.55579656,
-"dividendYield": 6.93,
+"dividendYield": 6.94,
 "px": 17.935
 },
 "VOE.VI": {
@@ -2642,7 +2642,7 @@
 "trailingPE": 33.05213,
 "forwardPE": 4.161453,
 "priceToBook": 0.20478036,
-"dividendYield": 7.66,
+"dividendYield": 7.56,
 "px": 69.74
 },
 "VRTX": {
@@ -2650,42 +2650,42 @@
 "longName": "Vertex Pharmaceuticals Incorporated",
 "sector": "Healthcare",
 "currency": "USD",
-"marketCap": 130455273472,
+"marketCap": 130280333312,
 "sharesOutstanding": 253537674,
 "impliedSharesOutstanding": 253537674,
-"trailingPE": 33.476902,
-"forwardPE": 25.834003,
-"priceToBook": 6.2392683,
+"trailingPE": 33.43201,
+"forwardPE": 25.79936,
+"priceToBook": 6.2309012,
 "dividendYield": 0.0,
-"px": 514.54
+"px": 513.85
 },
 "VZ": {
 "shortName": "Verizon Communications Inc.",
 "longName": "Verizon Communications Inc.",
 "sector": "Communication Services",
 "currency": "USD",
-"marketCap": 212079509504,
+"marketCap": 212327759872,
 "sharesOutstanding": 4144598336,
 "impliedSharesOutstanding": 4144598336,
-"trailingPE": 13.053597,
-"forwardPE": 9.615187,
-"priceToBook": 2.0010207,
-"dividendYield": 5.5,
-"px": 51.1701
+"trailingPE": 13.068877,
+"forwardPE": 9.626442,
+"priceToBook": 2.003363,
+"dividendYield": 5.52,
+"px": 51.23
 },
 "WFC": {
 "shortName": "Wells Fargo & Company",
 "longName": "Wells Fargo & Company",
 "sector": "Financial Services",
 "currency": "USD",
-"marketCap": 236170592256,
+"marketCap": 235585224704,
 "sharesOutstanding": 3001850317,
 "impliedSharesOutstanding": 3001850317,
-"trailingPE": 11.034362,
-"forwardPE": 9.846425,
-"priceToBook": 1.4884218,
-"dividendYield": 2.52,
-"px": 78.675
+"trailingPE": 11.007013,
+"forwardPE": 9.82202,
+"priceToBook": 1.4847327,
+"dividendYield": 2.55,
+"px": 78.48
 },
 "WIE.VI": {
 "shortName": "Wienerberger AG",
@@ -2698,7 +2698,7 @@
 "trailingPE": 26.071428,
 "forwardPE": 13.741177,
 "priceToBook": 0.6108787,
-"dividendYield": 6.48,
+"dividendYield": 6.51,
 "px": 14.6
 },
 "WKL.AS": {
@@ -2706,42 +2706,42 @@
 "longName": "Wolters Kluwer N.V.",
 "sector": "Industrials",
 "currency": "EUR",
-"marketCap": 21611102208,
+"marketCap": 21602258944,
 "sharesOutstanding": 221062821,
 "impliedSharesOutstanding": 221062821,
-"trailingPE": 16.711111,
-"forwardPE": 15.5940695,
-"priceToBook": 23.21539,
+"trailingPE": 16.704273,
+"forwardPE": 15.587688,
+"priceToBook": 23.20589,
 "dividendYield": 2.66,
-"px": 97.76
+"px": 97.72
 },
 "WMT": {
 "shortName": "Walmart Inc.",
 "longName": "Walmart Inc.",
 "sector": "Consumer Defensive",
 "currency": "USD",
-"marketCap": 977612767232,
+"marketCap": 976347398144,
 "sharesOutstanding": 7918469898,
 "impliedSharesOutstanding": 7918469898,
-"trailingPE": 47.122063,
-"forwardPE": 38.256603,
-"priceToBook": 9.758897,
-"dividendYield": 0.79,
-"px": 123.4598
+"trailingPE": 47.061073,
+"forwardPE": 38.20709,
+"priceToBook": 9.746265,
+"dividendYield": 0.8,
+"px": 123.3
 },
 "XOM": {
 "shortName": "ExxonMobil Holdings Corporation",
 "longName": "ExxonMobil Holdings Corporation",
 "sector": "Energy",
 "currency": "USD",
-"marketCap": 660711669760,
+"marketCap": 660058996736,
 "sharesOutstanding": 4079222444,
 "impliedSharesOutstanding": 4079222444,
-"trailingPE": 16.66358,
-"forwardPE": 13.301895,
-"priceToBook": 2.485842,
-"dividendYield": 2.63,
-"px": 161.97
+"trailingPE": 16.64712,
+"forwardPE": 13.288755,
+"priceToBook": 2.4833863,
+"dividendYield": 2.65,
+"px": 161.81
 },
 "ZAL.DE": {
 "shortName": "Zalando SE                    I",
